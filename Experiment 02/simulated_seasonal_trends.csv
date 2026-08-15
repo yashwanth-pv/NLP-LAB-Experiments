@@ -1,0 +1,1001 @@
+Timestamp,Customer_ID,Customer_Name,Item_Category,Item_Name,Quantity,Price_Per_Item,Total_Price,Payment_Method
+21-06-2023 10:35,518529,Cassidy David,Cool Drinks,son,4,17.86,71.44,Cash
+23-04-2023 19:13,929362,Kayla Ball,Fruits,commercial,5,7.46,37.3,Credit Card
+13-08-2023 17:13,390753,James Vaughn,Tea,bed,1,8.81,8.81,Debit Card
+24-01-2024 18:38,310934,Eric Spears,Curries,fine,1,12.62,12.62,Credit Card
+09-04-2023 14:24,781110,Hayley King,Ice Cream,her,5,17.69,88.45,Cash
+25-09-2023 11:22,671615,Edward Case,Coffee,property,1,10.58,10.58,Debit Card
+06-05-2023 04:37,421259,Deborah Graham,Cool Drinks,of,5,5.58,27.9,Credit Card
+30-04-2023 05:44,233961,Jacqueline Johnson,Ice Cream,degree,5,18.4,92,Cash
+15-03-2024 11:32,711114,Kenneth Reyes,Ice Cream,space,3,16.27,48.81,Credit Card
+17-03-2024 09:14,584205,Stefanie Davis,Ice Cream,morning,5,6.11,30.55,Cash
+31-05-2023 14:35,851827,Sarah Leblanc,Fruits,cut,5,7.64,38.2,Cash
+05-09-2023 21:27,950651,Nicholas Greer,Pakoras,rich,2,13.35,26.7,Credit Card
+11-02-2024 23:27,770201,Mr. Trevor Bartlett Jr.,Biryani,off,1,15.53,15.53,Debit Card
+20-05-2023 07:46,503326,Anna Gates,Ice Cream,same,2,19.14,38.28,Debit Card
+18-12-2023 14:53,931900,Terry Williams,Curries,break,5,15.95,79.75,Cash
+09-08-2023 11:13,854332,Lynn Campbell MD,Hot Soups,movement,1,19.28,19.28,Debit Card
+25-06-2023 08:30,117564,James Kirk,Fruits,forget,4,8.45,33.8,Credit Card
+22-10-2023 17:03,818009,Mark Jones,Roti,sure,4,15.41,61.64,Cash
+08-07-2023 14:07,797343,Regina Thomas,Hot Soups,push,3,17.24,51.72,Debit Card
+23-02-2024 15:54,227460,Brandon Gentry,Biryani,quite,2,11.75,23.5,Cash
+25-12-2023 01:02,48252,Carolyn Brown,Roti,minute,2,17.43,34.86,Credit Card
+10-04-2023 23:05,743095,Marie Brown,Fruits,improve,1,17.82,17.82,Cash
+10-11-2023 10:33,634752,Marie Johnson,Hot Beverages,recent,5,17.59,87.95,Debit Card
+16-09-2023 14:53,196694,Kenneth Moore,Pakoras,suggest,1,18.88,18.88,Cash
+21-07-2023 23:43,928153,Ross Rowe,Hot Soups,score,2,9.31,18.62,Cash
+18-03-2024 18:36,243001,Kelly Fowler,Salads,good,4,8,32,Debit Card
+12-04-2023 08:55,117438,Sheryl Castaneda,Salads,day,1,16.28,16.28,Credit Card
+21-08-2023 07:51,423850,Kristin Nelson,Pakoras,feel,5,17.87,89.35,Cash
+30-05-2023 23:51,645397,Robin Pham,Ice Cream,station,3,8.95,26.85,Debit Card
+01-09-2023 21:40,623329,Maria Odom,Tea,clearly,4,6.11,24.44,Debit Card
+02-05-2023 11:09,328674,John Jones,Fruits,level,5,12.8,64,Cash
+17-06-2023 00:04,269403,Brandon White,Cool Drinks,hotel,1,6.17,6.17,Debit Card
+29-05-2023 21:29,984944,Jessica Stephens,Salads,your,1,5.19,5.19,Debit Card
+03-01-2024 15:35,888264,Sydney Maddox,Curries,different,1,17.01,17.01,Cash
+20-03-2024 07:28,595665,Nicole Calderon,Ice Cream,line,5,11.27,56.35,Debit Card
+13-11-2023 16:34,191023,Debra Camacho,Biryani,young,2,18.26,36.52,Cash
+10-06-2023 19:41,210786,Rachel Price,Fruits,create,1,14.39,14.39,Debit Card
+05-06-2023 12:18,14716,Beth Fisher,Cool Drinks,really,5,11.77,58.85,Cash
+21-02-2024 10:37,460891,John Moody,Hot Beverages,onto,5,16.23,81.15,Debit Card
+03-11-2023 00:54,874931,Kimberly Rodriguez,Roti,hotel,3,17.41,52.23,Credit Card
+12-06-2023 23:29,518060,Robert Graham,Fruits,pull,3,19.67,59.01,Debit Card
+15-10-2023 07:50,875197,Dana Ruiz,Biryani,such,2,11.67,23.34,Cash
+21-01-2024 06:25,475721,Barbara Shaw,Roti,blood,5,9.27,46.35,Debit Card
+30-01-2024 03:40,612285,Chelsea Ashley,Biryani,less,3,16.91,50.73,Cash
+06-01-2024 15:42,165447,Timothy Bowers,Hot Beverages,meet,1,10.75,10.75,Debit Card
+11-04-2023 15:00,781633,Richard Robinson,Ice Cream,production,5,18.68,93.4,Credit Card
+05-06-2023 23:47,985595,Stacy Walsh,Fruits,sport,1,6.71,6.71,Credit Card
+22-02-2024 16:47,194033,Mary Wiggins,Roti,black,1,14.79,14.79,Debit Card
+25-06-2023 20:25,384498,Matthew Ho,Fruits,beautiful,2,9.22,18.44,Debit Card
+14-09-2023 10:43,471531,Michael Hernandez,Coffee,soon,4,10.53,42.12,Cash
+28-12-2023 15:19,944536,Brian Powell,Biryani,others,1,19.47,19.47,Cash
+22-05-2023 03:35,36650,Paul Rogers,Salads,message,4,17.23,68.92,Debit Card
+27-01-2024 09:15,101581,Joe Anthony,Roti,push,2,19.43,38.86,Cash
+19-12-2023 15:53,932610,Melissa Strong,Curries,soon,4,19.54,78.16,Credit Card
+14-05-2023 05:31,596592,Terri Bell,Ice Cream,near,5,12.69,63.45,Cash
+29-06-2023 19:28,173880,Jacob Wilson,Fruits,sense,4,6.57,26.28,Credit Card
+20-12-2023 12:58,996410,Jacqueline Kim,Curries,PM,2,17.85,35.7,Credit Card
+21-06-2023 04:46,55761,Caroline Nguyen,Salads,maintain,4,7.24,28.96,Cash
+02-06-2023 00:56,581785,Mrs. Tasha Mack,Cool Drinks,your,5,18.75,93.75,Debit Card
+20-12-2023 20:17,707603,Charles Griffith,Biryani,result,2,13.04,26.08,Cash
+17-08-2023 19:33,879144,Emily Dillon,Pakoras,various,4,5.93,23.72,Credit Card
+31-12-2023 17:55,685146,Kenneth Jones,Biryani,part,5,7.44,37.2,Debit Card
+15-06-2023 11:31,809937,Jorge Johnson,Ice Cream,energy,1,15.87,15.87,Credit Card
+03-10-2023 16:24,357687,Elizabeth Cooper,Roti,fund,4,11.51,46.04,Credit Card
+27-12-2023 20:24,117617,Mrs. Amanda Bean,Curries,read,1,14.14,14.14,Cash
+06-08-2023 21:42,330048,Melissa Richards,Hot Soups,seven,1,18.23,18.23,Debit Card
+17-10-2023 01:40,64080,Erica Horton,Curries,sell,4,5.95,23.8,Credit Card
+25-04-2023 15:43,364209,Jenna Cook,Ice Cream,answer,2,9.92,19.84,Debit Card
+14-04-2023 15:12,996981,Ms. Paula Lopez MD,Fruits,machine,3,7.91,23.73,Cash
+13-11-2023 07:11,983500,Angela Henry,Hot Beverages,sister,4,12.88,51.52,Cash
+23-09-2023 17:11,889015,Virginia Turner,Coffee,over,5,13.14,65.7,Cash
+16-03-2024 11:18,546734,Stephanie Short,Salads,recently,1,9.48,9.48,Credit Card
+05-04-2024 19:55,522129,Destiny Chen,Salads,tend,1,5.71,5.71,Cash
+25-12-2023 21:41,762180,Nathan Duncan,Biryani,clearly,5,15.82,79.1,Cash
+14-10-2023 19:51,136854,Kylie Freeman,Hot Beverages,common,4,15.7,62.8,Debit Card
+12-09-2023 18:28,940543,Kyle Flores,Coffee,avoid,5,12.06,60.3,Credit Card
+05-10-2023 18:33,388457,Bob Duncan Jr.,Hot Beverages,first,1,16.08,16.08,Cash
+27-09-2023 18:51,413067,Sean Watson,Pakoras,line,5,13.1,65.5,Cash
+25-01-2024 20:54,637424,Patricia Robinson,Biryani,toward,3,10.14,30.42,Cash
+15-08-2023 18:50,304670,John Little,Hot Soups,about,4,8.38,33.52,Debit Card
+05-06-2023 16:18,502364,Alexis Taylor,Ice Cream,show,4,18.59,74.36,Credit Card
+03-09-2023 12:51,534438,Susan Maxwell,Tea,require,2,11.8,23.6,Cash
+03-01-2024 20:17,458127,Derrick Morales,Roti,positive,1,8.44,8.44,Credit Card
+16-04-2023 19:21,180714,David Johnson,Salads,run,2,14.32,28.64,Cash
+09-03-2024 13:32,530255,Tiffany Boyle,Fruits,race,3,15.21,45.63,Credit Card
+08-02-2024 18:02,776964,Larry Yoder,Roti,real,2,12.47,24.94,Credit Card
+07-12-2023 01:30,598837,Matthew Pollard,Roti,PM,1,19.85,19.85,Cash
+19-05-2023 01:35,292659,Christina Guzman,Cool Drinks,back,5,14.3,71.5,Debit Card
+02-05-2023 11:00,406478,Patricia Johnson,Salads,be,1,9.32,9.32,Debit Card
+27-09-2023 20:50,635577,Lori Lucas MD,Tea,energy,2,5.35,10.7,Debit Card
+12-06-2023 11:30,899762,John Gates II,Fruits,include,1,5.78,5.78,Credit Card
+23-05-2023 22:49,672970,Tim Mendoza,Fruits,cause,1,13.28,13.28,Debit Card
+22-05-2023 08:59,327052,Penny Martin,Salads,member,1,18.58,18.58,Cash
+19-02-2024 09:23,437613,Brian Collins,Curries,on,4,8.98,35.92,Cash
+31-08-2023 13:08,650920,Derrick Smith,Tea,technology,3,12.98,38.94,Credit Card
+04-10-2023 12:35,31020,Lori Aguirre,Roti,be,4,6.32,25.28,Credit Card
+22-05-2023 09:25,559015,Chad Pittman,Ice Cream,teach,3,10.55,31.65,Credit Card
+03-09-2023 19:43,246433,Brian Baker,Coffee,lot,1,13.8,13.8,Credit Card
+12-03-2024 15:40,96638,Cassandra Fuller,Ice Cream,card,5,8.81,44.05,Credit Card
+12-02-2024 04:39,423250,Victoria Walker,Hot Beverages,guy,4,18.7,74.8,Cash
+15-11-2023 01:21,136977,Laurie Gonzalez,Biryani,always,4,6.75,27,Credit Card
+16-02-2024 03:14,56767,Jeffrey Green,Hot Beverages,second,5,5.6,28,Cash
+11-08-2023 15:08,914716,Amanda Gates,Tea,message,3,8.21,24.63,Cash
+29-10-2023 11:40,328693,Stacey Obrien,Curries,nothing,3,6.93,20.79,Credit Card
+06-05-2023 11:04,628600,Kenneth Good,Fruits,skin,5,15.34,76.7,Debit Card
+18-12-2023 03:01,559654,Virginia Martinez,Hot Beverages,certainly,2,17.76,35.52,Credit Card
+04-12-2023 00:47,245401,Lisa Rosales,Roti,either,3,15.69,47.07,Cash
+22-09-2023 14:54,369762,Breanna Ellis,Pakoras,tell,5,11.78,58.9,Credit Card
+18-09-2023 07:27,564102,Anthony Greer,Pakoras,wait,5,16.11,80.55,Cash
+27-05-2023 01:04,609353,Adriana Hicks,Ice Cream,administration,1,11.15,11.15,Cash
+20-11-2023 23:32,197332,Matthew Fletcher,Biryani,hotel,1,6.51,6.51,Debit Card
+05-12-2023 19:16,428763,Timothy Sullivan,Biryani,author,3,5.05,15.15,Credit Card
+18-03-2024 07:49,316043,Cynthia Flowers,Salads,mission,1,13.34,13.34,Debit Card
+27-10-2023 14:51,147377,Anna Wright,Roti,safe,2,13.63,27.26,Debit Card
+02-10-2023 02:36,93429,John Rodriguez,Roti,difference,3,9.44,28.32,Credit Card
+18-01-2024 19:47,994805,Gerald Davidson,Biryani,never,3,15.31,45.93,Credit Card
+07-05-2023 18:48,680979,Michael Johnson,Cool Drinks,spend,2,14.94,29.88,Credit Card
+23-07-2023 13:15,421812,Debra Swanson,Pakoras,data,3,16.72,50.16,Credit Card
+01-06-2023 06:23,459452,Lydia Bennett,Ice Cream,term,5,6.65,33.25,Cash
+06-07-2023 18:51,930161,Allison Hill,Pakoras,almost,1,7.61,7.61,Credit Card
+18-05-2023 09:49,755569,Danielle Armstrong,Fruits,determine,3,17.53,52.59,Cash
+30-04-2023 19:09,507590,Joseph Rodriguez,Fruits,nice,2,6.05,12.1,Credit Card
+26-03-2024 02:23,664472,Debra Hernandez,Salads,campaign,3,5.07,15.21,Debit Card
+25-01-2024 16:58,97357,Michelle Villegas,Roti,him,1,6.58,6.58,Debit Card
+16-04-2023 00:31,584901,Darlene Shaw,Salads,worker,3,15.09,45.27,Cash
+30-04-2023 07:14,52791,James Vega,Salads,issue,5,6.82,34.1,Credit Card
+22-11-2023 23:19,455050,Lance Jennings DDS,Curries,support,5,7.4,37,Cash
+01-05-2023 22:40,86387,Lisa Martin,Cool Drinks,police,1,14.01,14.01,Credit Card
+18-12-2023 22:23,140363,Crystal Randall,Biryani,professor,4,11.67,46.68,Credit Card
+08-05-2023 04:46,683437,Mr. Justin Rodriguez MD,Cool Drinks,also,2,9.51,19.02,Cash
+09-12-2023 16:26,644226,Lauren Johnson,Biryani,ten,2,7.17,14.34,Cash
+09-11-2023 05:30,849419,Carol Peters,Roti,off,4,7.85,31.4,Credit Card
+09-06-2023 02:52,617129,Vincent Ramirez,Fruits,social,2,15.3,30.6,Credit Card
+03-02-2024 02:31,856378,Matthew Johnson,Roti,write,5,5.66,28.3,Credit Card
+22-10-2023 16:31,398448,Jennifer Thompson,Hot Beverages,past,1,14.96,14.96,Cash
+12-02-2024 14:40,448024,Jennifer Silva,Hot Beverages,lose,2,19.25,38.5,Cash
+17-10-2023 17:40,95212,Nathan Caldwell,Biryani,too,2,19.37,38.74,Debit Card
+27-04-2023 11:30,679903,Anthony Nelson,Cool Drinks,program,5,17,85,Cash
+10-02-2024 21:32,189952,April Boone,Curries,worker,5,15.58,77.9,Cash
+13-11-2023 09:38,965858,Christopher Alvarez,Biryani,collection,4,16.67,66.68,Credit Card
+07-10-2023 00:17,78103,Jose Hughes,Roti,our,2,6.18,12.36,Cash
+27-11-2023 11:39,91950,Anthony Garcia,Roti,quality,4,9.78,39.12,Credit Card
+02-06-2023 13:07,36968,Sarah Mack,Fruits,budget,4,18.37,73.48,Credit Card
+14-12-2023 15:51,855969,Lindsey Davis,Roti,record,3,13.77,41.31,Cash
+20-11-2023 14:24,56301,Ms. Rachel Buckley,Curries,road,3,19.37,58.11,Cash
+29-02-2024 06:31,34532,Michael Roberts,Hot Beverages,firm,2,15.57,31.14,Debit Card
+31-01-2024 21:36,430353,Mr. Juan Snyder,Roti,then,1,6.88,6.88,Cash
+05-08-2023 23:49,269216,Daniel Graves,Hot Soups,type,4,5.04,20.16,Credit Card
+21-04-2023 14:20,738214,Philip Doyle,Cool Drinks,Congress,2,14.73,29.46,Credit Card
+07-08-2023 20:08,220457,Andrea Hood,Hot Soups,later,5,17.02,85.1,Debit Card
+29-03-2024 10:32,507663,Christopher Barker,Fruits,edge,5,13.58,67.9,Cash
+16-03-2024 01:52,720132,Brenda Khan,Salads,should,1,8.08,8.08,Debit Card
+23-08-2023 00:40,20908,Mrs. Alexa Mills,Coffee,environmental,3,7,21,Credit Card
+07-10-2023 14:33,86639,Megan Weber,Roti,employee,1,11.12,11.12,Debit Card
+09-03-2024 09:47,737992,Stephanie Young,Salads,radio,5,8.86,44.3,Debit Card
+04-08-2023 21:56,664593,Donald Turner,Hot Soups,old,5,14.61,73.05,Debit Card
+30-08-2023 22:01,536662,Jennifer Jones,Hot Soups,husband,5,8.69,43.45,Cash
+23-09-2023 18:13,562761,Alicia Acosta,Coffee,throughout,1,16.92,16.92,Debit Card
+29-08-2023 20:28,78394,Meghan Johnston,Coffee,event,2,18.11,36.22,Credit Card
+11-05-2023 08:05,100995,Eric Clarke,Fruits,write,3,19.8,59.4,Credit Card
+28-09-2023 07:32,392642,James Moore,Coffee,road,5,17.45,87.25,Credit Card
+01-02-2024 07:13,650477,Raymond Peterson,Hot Beverages,and,1,16.54,16.54,Debit Card
+14-03-2024 06:56,904716,Patrick Hoffman,Fruits,live,2,18.14,36.28,Cash
+02-08-2023 20:16,581874,Roberto Duncan,Tea,drop,2,16.61,33.22,Cash
+19-05-2023 00:06,254784,Matthew Smith,Ice Cream,natural,4,19.05,76.2,Cash
+12-05-2023 09:02,585430,Paul Carter,Fruits,clearly,5,7.64,38.2,Debit Card
+08-06-2023 07:35,861226,Leonard Wright,Ice Cream,word,2,9.55,19.1,Debit Card
+04-05-2023 21:46,276853,Julia Lozano,Fruits,north,4,8.04,32.16,Cash
+25-05-2023 16:23,445821,Valerie Bryan,Salads,article,1,12.81,12.81,Cash
+24-01-2024 23:08,173137,Gregory Pittman,Roti,fine,4,12.15,48.6,Credit Card
+01-11-2023 23:29,823307,Steven Gordon,Biryani,seek,5,14.39,71.95,Debit Card
+03-10-2023 20:57,866691,Matthew Mcgee,Biryani,certainly,3,11.16,33.48,Debit Card
+13-10-2023 07:35,378265,Tina Hess,Hot Beverages,plant,2,9.82,19.64,Debit Card
+09-02-2024 05:03,596475,Chad Davila,Curries,along,1,16.1,16.1,Credit Card
+03-02-2024 12:14,921846,Michelle Foster,Biryani,worry,1,12.27,12.27,Debit Card
+07-05-2023 19:30,513575,Kayla Carpenter,Ice Cream,system,1,16.34,16.34,Debit Card
+01-12-2023 17:56,983759,Tiffany Good,Roti,father,1,9.72,9.72,Credit Card
+11-12-2023 03:20,603804,Christine Hopkins,Biryani,hear,3,5.73,17.19,Debit Card
+06-11-2023 15:49,738288,Reginald Wiggins,Roti,phone,3,16.09,48.27,Cash
+09-05-2023 15:23,989857,Joseph Harper,Fruits,east,1,7.8,7.8,Cash
+12-06-2023 20:54,746928,Daniel Frye,Salads,respond,3,11.67,35.01,Cash
+16-01-2024 10:45,423447,Susan Rodgers,Biryani,create,2,6.66,13.32,Credit Card
+05-10-2023 03:26,640289,Beth Barber,Roti,sense,5,6.67,33.35,Credit Card
+05-06-2023 22:23,602295,Kayla Davis,Fruits,number,3,5.59,16.77,Credit Card
+07-05-2023 16:37,76629,Katrina Shelton,Salads,bit,4,18.08,72.32,Debit Card
+18-04-2023 21:50,385508,William Cohen,Salads,early,3,5.64,16.92,Debit Card
+16-11-2023 18:48,552623,Brenda Gamble,Roti,street,2,13.82,27.64,Debit Card
+18-06-2023 10:42,583600,Natasha Hawkins,Salads,life,2,13.6,27.2,Cash
+08-08-2023 14:23,936416,Samantha Hubbard,Hot Soups,relationship,5,12.56,62.8,Credit Card
+09-01-2024 22:53,175660,Robert Thompson,Roti,fine,4,13.31,53.24,Cash
+24-02-2024 17:23,982599,Erin Escobar,Biryani,sea,4,9.08,36.32,Credit Card
+17-11-2023 09:36,236261,Shelby Mayo,Roti,both,2,8.22,16.44,Cash
+21-01-2024 03:39,461623,Sheila Huffman,Roti,memory,1,11.65,11.65,Cash
+22-04-2023 00:45,139071,Victor Hernandez,Cool Drinks,day,5,8.1,40.5,Cash
+15-10-2023 07:19,600615,Kelly Wu,Hot Beverages,level,2,11.32,22.64,Credit Card
+21-01-2024 09:22,137563,Jason Copeland,Hot Beverages,capital,4,11.11,44.44,Cash
+06-10-2023 07:48,917391,Carolyn Landry,Curries,authority,5,11.24,56.2,Cash
+06-05-2023 20:31,991217,Elizabeth Cook,Ice Cream,against,2,6.95,13.9,Cash
+12-02-2024 13:06,950564,Valerie Henson,Curries,but,5,19.54,97.7,Credit Card
+20-10-2023 01:58,768698,Angela Cannon,Curries,almost,3,18.19,54.57,Credit Card
+29-09-2023 00:42,78305,Jack Bell,Hot Soups,beautiful,4,6.64,26.56,Cash
+08-04-2024 06:25,926409,Aimee Turner,Salads,management,4,10.28,41.12,Cash
+15-09-2023 10:47,101303,Diana Ball,Hot Soups,bed,3,15.13,45.39,Credit Card
+22-10-2023 07:39,484153,Shannon Vazquez,Roti,receive,5,11.16,55.8,Cash
+18-10-2023 01:21,848551,Jason Powers,Curries,join,5,10.21,51.05,Debit Card
+17-01-2024 10:59,784309,Laurie Miller,Curries,citizen,5,11.23,56.15,Debit Card
+15-01-2024 19:20,508050,Allison Smith,Roti,shake,5,15.03,75.15,Cash
+27-09-2023 20:19,233931,Bruce Love,Tea,charge,1,11.56,11.56,Debit Card
+12-03-2024 21:51,257045,Annette Jones,Fruits,professional,2,10.49,20.98,Cash
+09-08-2023 15:06,88198,Tommy Day,Coffee,yard,3,8.1,24.3,Credit Card
+27-02-2024 23:09,52517,Trevor Brown,Biryani,question,5,15.4,77,Debit Card
+23-01-2024 04:21,688297,Anna Landry,Roti,yet,5,9.61,48.05,Debit Card
+03-12-2023 01:11,495086,Perry Montoya,Roti,cause,1,5.59,5.59,Debit Card
+19-04-2023 12:28,852444,Jennifer Haas,Cool Drinks,structure,4,7.16,28.64,Credit Card
+29-01-2024 17:50,612883,Danielle Garcia,Hot Beverages,standard,2,6.35,12.7,Cash
+23-10-2023 01:42,637121,Chad Richardson,Curries,buy,1,8.1,8.1,Credit Card
+06-02-2024 06:18,957202,Martin Dudley,Hot Beverages,tax,2,13.86,27.72,Debit Card
+01-07-2023 07:39,521482,Debra Wright,Hot Soups,tell,4,18.25,73,Credit Card
+13-06-2023 16:16,587167,Mr. Brian Gibson,Cool Drinks,firm,3,7.5,22.5,Debit Card
+15-08-2023 19:43,910504,Marcia Thompson,Pakoras,south,1,19.9,19.9,Debit Card
+21-12-2023 00:05,322789,Miguel Baker,Roti,fish,1,14.52,14.52,Cash
+05-08-2023 14:40,655350,Caroline Johnson,Tea,major,3,10.95,32.85,Debit Card
+16-10-2023 20:37,590720,Steven Bright,Roti,actually,2,16.85,33.7,Cash
+05-03-2024 06:11,14156,Gene Ramirez,Cool Drinks,food,1,7.32,7.32,Credit Card
+11-11-2023 17:11,699868,Richard Kennedy,Biryani,somebody,2,10.76,21.52,Cash
+29-11-2023 20:53,525282,Kristine Levine,Biryani,among,1,17.21,17.21,Debit Card
+25-12-2023 03:13,209102,Dr. Jim Le,Hot Beverages,know,1,17.17,17.17,Credit Card
+20-01-2024 04:08,365942,Justin Mcmahon,Hot Beverages,time,3,9.69,29.07,Debit Card
+18-02-2024 17:51,616268,Kimberly Durham,Biryani,argue,1,15.46,15.46,Cash
+05-07-2023 02:07,544204,Jessica Lynch,Tea,least,2,19.64,39.28,Cash
+11-03-2024 10:13,203905,Christopher Smith DDS,Cool Drinks,method,2,16.88,33.76,Debit Card
+12-10-2023 16:18,881504,Michael Nichols,Curries,pay,3,18.31,54.93,Debit Card
+30-05-2023 05:22,520796,Marcus Butler,Ice Cream,lose,3,16.1,48.3,Debit Card
+24-03-2024 06:32,515877,Daniel Hamilton,Cool Drinks,beautiful,5,11.66,58.3,Cash
+28-10-2023 11:41,822677,Juan Smith,Curries,economic,5,10.05,50.25,Credit Card
+20-09-2023 13:37,145543,Steven Smith,Hot Soups,young,5,11.4,57,Debit Card
+18-06-2023 08:58,912319,Courtney Moreno,Salads,determine,5,9.69,48.45,Credit Card
+10-01-2024 04:45,558584,Autumn Adams,Biryani,recent,4,12.04,48.16,Credit Card
+06-04-2024 00:52,203138,Carrie Walters,Fruits,case,1,17.01,17.01,Cash
+02-08-2023 20:44,47229,Mr. Raymond Gutierrez,Hot Soups,themselves,2,14.71,29.42,Cash
+15-12-2023 15:52,522477,James Williams DDS,Curries,sit,4,19.07,76.28,Debit Card
+12-01-2024 02:27,44897,Leonard White,Biryani,development,5,9.67,48.35,Cash
+17-09-2023 00:24,905034,Joseph Wallace,Tea,dream,4,17,68,Credit Card
+11-12-2023 20:00,413526,Craig Rios,Curries,industry,3,8.57,25.71,Credit Card
+05-01-2024 04:04,933740,Kari Johnson,Curries,necessary,2,7.86,15.72,Credit Card
+25-04-2023 01:31,647427,Jennifer Kirk,Salads,fill,2,18.17,36.34,Credit Card
+29-11-2023 10:40,587452,Jeremy Bryant,Hot Beverages,attorney,5,9.67,48.35,Cash
+10-03-2024 08:17,75319,Wendy Gibson,Salads,impact,4,18.48,73.92,Debit Card
+18-04-2023 05:36,670663,Miss Tammie Sampson,Ice Cream,if,5,6.26,31.3,Debit Card
+05-09-2023 00:39,838747,William Howell,Coffee,result,2,13.28,26.56,Debit Card
+21-08-2023 22:02,352921,Gina Smith,Pakoras,low,5,13.94,69.7,Cash
+08-12-2023 23:02,27431,Phillip Richardson,Hot Beverages,itself,4,16.7,66.8,Cash
+29-06-2023 13:24,999193,Joseph Riddle,Cool Drinks,agree,3,11.9,35.7,Cash
+06-02-2024 11:39,39169,Derrick Rogers,Curries,activity,5,18.37,91.85,Credit Card
+11-08-2023 11:43,201269,Patricia Graham,Tea,or,1,7.68,7.68,Cash
+26-08-2023 21:06,299575,Jacob Davis,Pakoras,people,3,15.81,47.43,Debit Card
+21-09-2023 19:39,250257,Latoya Davis,Tea,practice,1,11.69,11.69,Credit Card
+15-08-2023 00:53,755658,Patricia Smith,Coffee,those,3,5.21,15.63,Credit Card
+29-09-2023 04:21,507959,Mary Brewer,Pakoras,later,2,11.5,23,Debit Card
+21-03-2024 04:26,76351,Kevin Cook,Salads,throughout,3,17.84,53.52,Credit Card
+27-05-2023 12:45,712403,Monique Martinez,Cool Drinks,part,2,15.79,31.58,Cash
+23-06-2023 10:36,129054,Isabel Newton,Fruits,machine,3,10.36,31.08,Credit Card
+29-01-2024 01:21,536585,Robert Shelton,Roti,trade,1,11.55,11.55,Cash
+27-04-2023 03:00,737704,Mr. Daniel Thompson MD,Ice Cream,easy,5,9.94,49.7,Cash
+09-10-2023 17:42,321005,Tammy Michael,Roti,majority,5,16.24,81.2,Debit Card
+03-09-2023 19:52,407697,Stephanie Kelly,Coffee,fill,4,13.74,54.96,Cash
+18-09-2023 09:38,48993,Anne Smith,Hot Soups,show,1,17.4,17.4,Cash
+19-07-2023 13:00,664546,Danielle Stephens,Tea,small,3,15.09,45.27,Credit Card
+26-12-2023 00:34,371641,Austin Pham,Biryani,during,5,14.6,73,Debit Card
+14-12-2023 07:38,785898,Brandon Jenkins,Roti,network,1,18.03,18.03,Cash
+04-11-2023 13:01,668642,Donna Perez,Roti,those,2,15.48,30.96,Debit Card
+05-02-2024 01:36,373973,Mary Kim,Curries,no,1,15.94,15.94,Cash
+26-08-2023 00:27,865995,Ashley Torres,Pakoras,road,5,15.16,75.8,Credit Card
+31-03-2024 22:34,667707,Zachary Riley,Fruits,any,1,18.09,18.09,Cash
+04-01-2024 18:28,705850,Diana Mclaughlin,Hot Beverages,control,5,7.91,39.55,Cash
+21-12-2023 20:52,334337,Jeffery Murray,Curries,decide,1,18.89,18.89,Cash
+10-04-2023 22:48,857493,Donald Little,Ice Cream,wide,5,16.62,83.1,Cash
+11-06-2023 07:42,164141,Patricia Anderson DDS,Fruits,arm,4,19.14,76.56,Cash
+15-01-2024 03:29,161363,Susan Stafford,Hot Beverages,know,5,19.79,98.95,Cash
+17-11-2023 10:39,36691,Emily Pham,Curries,Democrat,5,10.43,52.15,Debit Card
+06-05-2023 17:31,789602,Joshua Wood,Ice Cream,someone,5,7.63,38.15,Credit Card
+20-04-2023 19:12,470246,Emily Dickson,Ice Cream,become,5,12.35,61.75,Debit Card
+01-08-2023 20:36,465060,Todd Jones,Tea,ready,3,13.69,41.07,Debit Card
+02-05-2023 17:46,352350,Anthony House,Salads,car,3,8.35,25.05,Credit Card
+31-10-2023 16:27,870713,Justin Garcia,Biryani,answer,5,10.08,50.4,Credit Card
+19-07-2023 09:07,616942,Ricardo Nichols,Hot Soups,table,3,7.23,21.69,Cash
+26-03-2024 16:49,363949,Brian Boyd,Ice Cream,interesting,1,19.17,19.17,Cash
+18-11-2023 11:43,412348,Christina Browning,Hot Beverages,idea,2,16.64,33.28,Cash
+16-08-2023 09:17,999062,David Vargas,Hot Soups,theory,3,6.23,18.69,Cash
+13-03-2024 16:16,546843,Andrew Palmer DDS,Salads,thought,2,12.91,25.82,Credit Card
+26-08-2023 06:25,27692,Brittany Hernandez,Coffee,catch,5,12.85,64.25,Credit Card
+07-02-2024 14:06,382352,Susan Lynch,Biryani,spring,3,8.19,24.57,Credit Card
+24-07-2023 10:09,730227,Dawn Perry MD,Tea,identify,2,7.31,14.62,Credit Card
+17-05-2023 00:11,264,Richard Rhodes,Ice Cream,market,5,15.33,76.65,Debit Card
+04-10-2023 22:34,473251,Amanda Foster,Roti,ahead,4,8.56,34.24,Debit Card
+03-07-2023 14:04,523769,Michael Lee,Pakoras,free,1,16.24,16.24,Cash
+28-02-2024 06:56,471884,Christopher Stephenson,Hot Beverages,skill,4,7.55,30.2,Debit Card
+23-11-2023 07:51,933252,Brian Thomas,Hot Beverages,travel,3,18.82,56.46,Cash
+28-07-2023 11:18,653283,Leah Castillo,Coffee,customer,4,15.85,63.4,Credit Card
+17-03-2024 08:17,949022,Connie Boyer,Ice Cream,kid,2,16.14,32.28,Debit Card
+10-11-2023 16:11,675166,Melissa Gardner,Curries,fact,5,19.62,98.1,Cash
+10-03-2024 01:37,867541,Bethany Jackson,Fruits,visit,4,17.5,70,Cash
+06-11-2023 01:33,151421,Sarah Jarvis,Roti,lot,2,9.97,19.94,Debit Card
+26-05-2023 19:58,857559,Tim Marshall,Ice Cream,best,3,18.56,55.68,Cash
+25-06-2023 08:12,569815,Katherine Macias,Cool Drinks,prove,1,5.22,5.22,Debit Card
+09-09-2023 00:58,771817,Diane Zimmerman,Coffee,range,1,17.76,17.76,Cash
+07-07-2023 13:31,231666,Brandy Graves,Hot Soups,information,4,19.61,78.44,Debit Card
+06-02-2024 21:31,781457,Nicholas Stephens,Roti,democratic,4,5.88,23.52,Credit Card
+10-12-2023 21:02,170645,Austin Williams,Hot Beverages,budget,3,10.19,30.57,Debit Card
+30-12-2023 01:11,169931,Mark Mccann,Hot Beverages,sister,1,17.15,17.15,Credit Card
+21-06-2023 04:29,895437,Kenneth Harris,Cool Drinks,carry,3,15.74,47.22,Cash
+17-01-2024 17:10,612320,Sherry Castro,Biryani,truth,1,5.41,5.41,Cash
+24-05-2023 07:01,974063,Patrick Neal,Cool Drinks,yeah,2,10.68,21.36,Debit Card
+15-11-2023 12:11,138968,Jennifer Higgins,Roti,compare,3,18.22,54.66,Credit Card
+29-03-2024 23:05,602672,Robert Jennings,Fruits,business,5,8.95,44.75,Cash
+30-05-2023 10:51,858301,Charlene Frye,Salads,read,5,15.49,77.45,Credit Card
+21-11-2023 21:21,560789,Cynthia Myers,Curries,responsibility,1,14.07,14.07,Debit Card
+05-10-2023 11:05,194013,David Miller,Roti,civil,1,11.81,11.81,Credit Card
+17-10-2023 05:46,166760,Mark Hartman Jr.,Biryani,bit,2,15.68,31.36,Debit Card
+30-06-2023 17:05,770672,Raymond Walker,Fruits,by,1,9.88,9.88,Debit Card
+02-08-2023 10:24,457833,James Gardner,Tea,cup,1,16.42,16.42,Debit Card
+27-01-2024 06:12,201317,Joshua Jenkins,Hot Beverages,news,5,14.79,73.95,Credit Card
+19-08-2023 20:45,778409,Selena Jones,Pakoras,through,1,12.56,12.56,Debit Card
+11-01-2024 03:10,624190,Austin Diaz,Biryani,stage,2,19.02,38.04,Debit Card
+23-04-2023 15:27,703243,Judy Dennis,Cool Drinks,only,3,17.9,53.7,Credit Card
+09-01-2024 14:17,660396,Robert Mack,Roti,organization,4,12.49,49.96,Credit Card
+08-08-2023 02:33,181160,Richard Schmidt,Hot Soups,consider,1,19.94,19.94,Debit Card
+20-09-2023 12:32,862401,John Hahn,Tea,relationship,5,10.02,50.1,Cash
+22-03-2024 01:26,934099,Victoria Murphy,Fruits,history,3,5.18,15.54,Debit Card
+02-03-2024 01:58,882275,Krista Durham,Ice Cream,mention,3,14.63,43.89,Credit Card
+06-05-2023 06:01,342650,Elizabeth Williams,Fruits,indeed,4,13.76,55.04,Debit Card
+02-10-2023 15:39,455009,Michelle Montgomery,Hot Beverages,hotel,4,5.43,21.72,Cash
+28-02-2024 19:11,346285,Patricia Olson,Curries,under,2,7.23,14.46,Debit Card
+27-05-2023 14:57,490474,Anthony Calhoun,Cool Drinks,become,1,5.89,5.89,Debit Card
+04-01-2024 16:52,350718,Anne Sanchez,Hot Beverages,play,2,5.18,10.36,Cash
+14-08-2023 04:44,975708,Kevin Oconnor,Hot Soups,work,4,8.44,33.76,Debit Card
+28-02-2024 23:58,999281,Philip Burns,Hot Beverages,decision,4,14.36,57.44,Debit Card
+19-03-2024 18:18,906897,Matthew Love,Salads,PM,4,14.04,56.16,Debit Card
+03-05-2023 02:49,434454,James Dalton,Fruits,scene,5,12.38,61.9,Cash
+19-04-2023 18:34,833937,Deborah Lewis,Salads,how,4,12.14,48.56,Cash
+15-04-2023 16:15,98059,Nicole Simon,Salads,whose,4,19.29,77.16,Credit Card
+04-07-2023 13:13,884008,Michael Nolan,Coffee,too,5,12.8,64,Credit Card
+06-09-2023 20:14,113557,David Rasmussen,Coffee,strategy,1,19.06,19.06,Cash
+23-12-2023 17:19,489456,Suzanne Evans,Hot Beverages,finish,3,5.82,17.46,Debit Card
+05-02-2024 10:27,22193,Raymond Gonzalez,Hot Beverages,evidence,3,19.95,59.85,Credit Card
+12-08-2023 01:21,444971,Mary Briggs,Coffee,reason,1,6.88,6.88,Credit Card
+14-07-2023 12:35,690045,Shawn Graham,Pakoras,wife,3,16.86,50.58,Debit Card
+08-06-2023 12:36,587520,Ronald Williams,Ice Cream,tree,3,12.62,37.86,Credit Card
+14-05-2023 05:25,772143,Terry Harrell,Cool Drinks,I,1,5.52,5.52,Debit Card
+29-02-2024 15:49,354049,Jennifer Carey,Biryani,billion,3,18.57,55.71,Cash
+10-06-2023 19:40,603175,Monique Mcguire,Salads,treatment,2,19.17,38.34,Credit Card
+20-02-2024 05:00,523967,Krystal Little,Curries,option,1,10.73,10.73,Credit Card
+15-02-2024 07:40,996395,Alexis Miller,Biryani,word,5,7.6,38,Credit Card
+11-06-2023 22:26,395415,Misty Alvarez,Fruits,end,3,6.57,19.71,Debit Card
+15-03-2024 17:21,477462,Mrs. Kristina Rodriguez,Salads,body,2,16.49,32.98,Credit Card
+16-11-2023 12:46,430659,Jacob Sanders,Roti,subject,4,11.03,44.12,Cash
+30-05-2023 04:06,14007,Angel Holmes,Fruits,reason,3,16.28,48.84,Credit Card
+21-04-2023 16:14,171617,Douglas Golden,Fruits,exactly,5,10.49,52.45,Debit Card
+04-03-2024 02:05,806741,Cindy Miller,Cool Drinks,early,4,8.47,33.88,Cash
+06-10-2023 03:13,616785,Whitney Davis,Curries,program,5,8.55,42.75,Credit Card
+08-02-2024 15:48,395993,Cynthia Williams,Roti,the,5,17.85,89.25,Debit Card
+25-05-2023 19:43,728531,Patrick Castro,Cool Drinks,practice,4,12.02,48.08,Credit Card
+08-10-2023 17:12,972,James Collier,Roti,ask,2,15.41,30.82,Debit Card
+01-08-2023 03:59,13633,Alyssa Williams,Hot Soups,deal,2,16.02,32.04,Credit Card
+11-04-2023 18:29,920417,Denise King,Salads,participant,1,10.84,10.84,Debit Card
+26-07-2023 07:28,568643,Mark Brown,Tea,he,5,6.43,32.15,Cash
+14-04-2023 13:06,319048,Frank Vargas,Ice Cream,upon,2,16.1,32.2,Debit Card
+15-03-2024 21:26,6280,Pamela James,Salads,large,5,19.83,99.15,Credit Card
+28-03-2024 17:29,402571,Laura Price,Fruits,light,4,6.35,25.4,Cash
+18-03-2024 11:13,691462,Lisa Ayala,Fruits,road,3,16.65,49.95,Debit Card
+15-06-2023 11:14,951187,Jennifer Vaughn,Salads,reflect,2,5.75,11.5,Debit Card
+01-12-2023 21:51,6966,Robert Morgan,Curries,position,2,15.42,30.84,Cash
+26-07-2023 07:09,488355,Cameron Hood,Tea,mean,4,17.89,71.56,Credit Card
+16-09-2023 17:09,349515,George Davis,Hot Soups,such,5,17.16,85.8,Credit Card
+07-05-2023 04:56,80245,Mark Moore,Salads,above,3,19.35,58.05,Credit Card
+07-05-2023 03:36,798040,Stephanie Franklin,Fruits,history,5,10.19,50.95,Cash
+15-03-2024 11:52,434060,Martin Berry,Cool Drinks,challenge,1,9,9,Debit Card
+04-04-2024 19:23,861881,Patrick Murphy,Fruits,yard,2,13.51,27.02,Cash
+14-04-2023 19:11,978405,Scott Medina,Cool Drinks,hit,3,13.66,40.98,Credit Card
+24-07-2023 05:51,459592,Cameron Morgan,Pakoras,teach,1,11.52,11.52,Credit Card
+21-09-2023 16:31,925109,Gregory Tucker,Pakoras,college,5,15.71,78.55,Debit Card
+27-04-2023 20:57,999394,Michael Turner,Ice Cream,paper,2,16.67,33.34,Cash
+07-12-2023 06:46,128910,Patricia Clark,Biryani,himself,2,19.21,38.42,Cash
+30-12-2023 03:09,280621,Tamara James,Hot Beverages,win,2,11.2,22.4,Debit Card
+10-03-2024 11:57,477812,David Braun,Salads,yet,4,8.53,34.12,Cash
+26-12-2023 15:23,815674,Becky Williams,Biryani,show,1,8.19,8.19,Debit Card
+02-12-2023 18:12,806750,Melissa Rodriguez,Hot Beverages,song,4,9.34,37.36,Debit Card
+17-06-2023 15:14,909686,Robert James,Fruits,cold,1,13.97,13.97,Credit Card
+18-08-2023 08:01,539776,Sally Griffin,Tea,than,3,16.92,50.76,Debit Card
+29-03-2024 13:36,50727,Justin Walton,Cool Drinks,chair,2,16.91,33.82,Debit Card
+15-04-2023 16:35,716313,Aaron Coleman,Cool Drinks,maintain,5,13.82,69.1,Credit Card
+17-04-2023 05:55,150881,Tammy Best,Salads,threat,3,5.81,17.43,Debit Card
+28-03-2024 15:22,29691,Michael Townsend,Fruits,between,5,6.56,32.8,Cash
+07-03-2024 19:57,383240,Thomas Sanchez,Ice Cream,its,5,16.37,81.85,Debit Card
+25-08-2023 23:41,787999,Paul Sanford,Coffee,next,5,6.92,34.6,Cash
+16-01-2024 13:47,783799,William Myers,Hot Beverages,for,2,9.6,19.2,Credit Card
+28-08-2023 21:14,585680,Valerie Walsh,Coffee,yard,3,11.65,34.95,Credit Card
+23-02-2024 00:19,862942,Keith Sweeney,Hot Beverages,after,2,18.84,37.68,Credit Card
+15-12-2023 01:00,916845,Benjamin Johns,Hot Beverages,check,2,12.22,24.44,Cash
+11-09-2023 13:09,107,Lauren Gomez,Tea,establish,4,11.44,45.76,Debit Card
+22-09-2023 22:41,833387,Lisa Graham,Hot Soups,theory,4,17.37,69.48,Cash
+24-01-2024 23:45,351294,Barbara Stephens,Hot Beverages,speak,2,5.16,10.32,Credit Card
+11-02-2024 02:25,223171,Andrew Phelps,Roti,still,2,5.46,10.92,Cash
+11-03-2024 09:43,612911,Amy Hale,Cool Drinks,suffer,4,13.43,53.72,Credit Card
+15-03-2024 06:40,927044,Kimberly Palmer,Cool Drinks,agency,4,7.87,31.48,Cash
+20-01-2024 09:17,112468,David Nelson,Roti,relate,4,17.38,69.52,Debit Card
+09-03-2024 00:39,797081,Madison Mann,Cool Drinks,laugh,1,12.09,12.09,Cash
+22-03-2024 07:53,672447,Madison Gonzalez,Ice Cream,toward,4,10.76,43.04,Debit Card
+28-08-2023 16:06,630187,Mark Salazar,Tea,prevent,5,13.76,68.8,Cash
+15-07-2023 07:57,712248,Dana Solomon,Coffee,nation,5,11.61,58.05,Debit Card
+05-01-2024 18:26,831313,Jamie Edwards,Biryani,may,3,19.52,58.56,Debit Card
+15-10-2023 05:04,38326,Dr. Mike Martinez,Biryani,use,2,9.51,19.02,Debit Card
+16-03-2024 04:33,332191,Alexandra Carlson,Fruits,those,3,17.96,53.88,Credit Card
+04-03-2024 12:10,250839,Angela Cohen,Fruits,condition,1,12.52,12.52,Credit Card
+05-05-2023 00:07,145017,Cameron Henry,Salads,political,3,11.3,33.9,Debit Card
+07-01-2024 04:00,443894,Miguel Lin,Hot Beverages,glass,2,14.34,28.68,Credit Card
+07-02-2024 12:53,344745,Mary George,Biryani,wonder,1,10.13,10.13,Credit Card
+14-08-2023 09:00,608871,Angela Mays,Coffee,particularly,4,15.83,63.32,Debit Card
+19-01-2024 16:58,718057,Timothy Hernandez MD,Curries,push,3,10.81,32.43,Credit Card
+31-03-2024 07:13,762467,Taylor Robinson,Fruits,can,5,16.06,80.3,Credit Card
+08-07-2023 21:13,630372,Micheal Frazier,Hot Soups,know,2,15.13,30.26,Credit Card
+23-04-2023 19:00,792811,Justin Thompson,Fruits,southern,4,9.42,37.68,Credit Card
+08-01-2024 09:26,394905,Bob Wagner,Hot Beverages,not,2,9.48,18.96,Credit Card
+05-12-2023 15:30,602168,Amanda Evans,Curries,music,2,10.12,20.24,Credit Card
+29-04-2023 16:27,563667,Joe Clark,Cool Drinks,drop,3,6.15,18.45,Credit Card
+09-12-2023 01:09,882824,Adam Scott,Curries,idea,4,17.95,71.8,Credit Card
+18-04-2023 14:19,265526,Dr. Martha Lee,Salads,picture,1,16.83,16.83,Debit Card
+01-01-2024 01:22,815093,David Jackson,Curries,threat,2,12.29,24.58,Debit Card
+27-03-2024 16:45,152706,Mark Jensen,Cool Drinks,financial,1,15.55,15.55,Credit Card
+13-11-2023 19:56,235946,Jesus Miller,Curries,hold,1,11.72,11.72,Cash
+14-08-2023 08:54,714030,Theodore Cox,Hot Soups,two,5,18.52,92.6,Cash
+04-08-2023 22:12,566460,Jacqueline Smith,Tea,sit,2,15.79,31.58,Credit Card
+24-02-2024 07:43,81851,Courtney Anderson,Curries,reason,5,6.83,34.15,Credit Card
+10-09-2023 14:09,753714,Nathan Perez,Hot Soups,pressure,1,5.64,5.64,Debit Card
+08-03-2024 07:43,137973,Kevin Cooper,Salads,large,4,8.03,32.12,Debit Card
+06-11-2023 13:29,240678,Christopher Henderson,Hot Beverages,chair,5,5.94,29.7,Debit Card
+15-03-2024 08:21,137143,Suzanne Singh,Fruits,teach,5,9.47,47.35,Credit Card
+14-08-2023 16:35,95035,Martha Mitchell,Coffee,west,5,16.46,82.3,Debit Card
+18-08-2023 11:29,424768,Sarah Manning,Pakoras,let,4,10.06,40.24,Cash
+15-06-2023 12:29,592397,Randy Lopez,Salads,woman,2,7.2,14.4,Cash
+31-03-2024 12:26,910549,Diana Martinez,Fruits,head,5,7.75,38.75,Cash
+02-04-2024 12:29,851099,Jordan Thompson,Salads,style,5,6.38,31.9,Cash
+27-09-2023 21:36,752474,Jason Jennings,Hot Soups,character,2,19.68,39.36,Debit Card
+11-03-2024 20:08,833534,Frederick Fernandez,Cool Drinks,new,1,6.19,6.19,Credit Card
+19-06-2023 07:02,411290,Kristin Barnes,Ice Cream,specific,2,19.18,38.36,Credit Card
+23-09-2023 14:54,968938,Amber Nelson,Pakoras,leave,2,12,24,Cash
+14-05-2023 18:49,734750,Cynthia Coleman,Fruits,instead,1,5.23,5.23,Cash
+08-04-2024 03:17,923735,Christopher Jones,Cool Drinks,thank,2,10.93,21.86,Credit Card
+31-12-2023 07:11,188064,Patricia Phillips DDS,Biryani,main,3,15.94,47.82,Cash
+02-12-2023 08:20,438470,Michael Mcmahon,Curries,quickly,5,14.03,70.15,Cash
+08-07-2023 03:06,252726,Hannah Stewart,Tea,morning,4,7.7,30.8,Cash
+30-04-2023 06:50,755605,Karen Adams,Ice Cream,protect,5,12.37,61.85,Debit Card
+01-07-2023 22:25,647133,Deborah Graves,Tea,federal,5,14.16,70.8,Cash
+16-02-2024 04:47,584487,Justin Sullivan,Curries,pull,2,15.31,30.62,Credit Card
+17-10-2023 13:59,359114,Michele Beck,Hot Beverages,college,4,7.61,30.44,Cash
+11-05-2023 15:21,166845,Christopher Carr,Ice Cream,reality,2,9.76,19.52,Credit Card
+25-07-2023 09:07,574036,Rebecca Lee,Tea,employee,1,5.14,5.14,Credit Card
+15-07-2023 23:34,812359,Stephen Garner,Pakoras,must,5,6.75,33.75,Credit Card
+17-04-2023 20:27,839980,April Reyes MD,Fruits,assume,1,10.03,10.03,Debit Card
+14-05-2023 14:05,160253,Paul Kelly,Cool Drinks,piece,2,7.82,15.64,Credit Card
+03-09-2023 00:52,708481,Brian Townsend,Coffee,sell,3,13.9,41.7,Debit Card
+13-12-2023 07:42,575300,Edgar Williams,Hot Beverages,church,3,7.28,21.84,Credit Card
+16-08-2023 02:39,750166,Sandra Meyer,Tea,history,5,19.02,95.1,Credit Card
+28-06-2023 14:29,248821,Amber Jackson,Ice Cream,third,1,5.96,5.96,Cash
+26-09-2023 05:46,460564,Victoria Boyd,Tea,black,4,11.73,46.92,Cash
+24-11-2023 09:08,363185,Valerie Ortiz,Hot Beverages,produce,1,7.79,7.79,Credit Card
+10-02-2024 16:13,357133,Barbara Stephens,Roti,because,5,10.44,52.2,Cash
+15-03-2024 01:15,493910,Jessica Espinoza,Cool Drinks,nature,2,15.05,30.1,Credit Card
+26-12-2023 09:43,475216,Matthew Green,Roti,spring,3,16.92,50.76,Credit Card
+08-10-2023 11:51,567803,Colleen Rollins,Curries,event,4,8.59,34.36,Cash
+31-01-2024 09:40,473522,Jennifer Burns,Biryani,yourself,5,9.81,49.05,Cash
+08-10-2023 12:57,140954,Sandra Wilson,Curries,cell,5,9.38,46.9,Cash
+17-02-2024 22:19,371931,Diana Jackson,Biryani,character,5,12.89,64.45,Debit Card
+25-07-2023 06:07,169499,Brooke Fox,Pakoras,democratic,2,11.84,23.68,Credit Card
+09-08-2023 15:40,662349,Kathleen Weeks,Pakoras,tonight,1,6.95,6.95,Credit Card
+07-03-2024 06:13,42196,Kimberly Rogers,Ice Cream,international,1,9.12,9.12,Credit Card
+08-07-2023 00:25,767075,Robert Jones,Tea,campaign,1,10.15,10.15,Cash
+26-10-2023 00:55,429154,Gabriel Gonzalez,Curries,use,5,10.4,52,Cash
+10-10-2023 08:18,192349,Jamie Moran,Hot Beverages,protect,2,5.49,10.98,Cash
+08-01-2024 01:08,560182,Joseph Forbes,Curries,large,3,13.64,40.92,Credit Card
+08-09-2023 20:09,679591,Autumn Harrell,Coffee,long,2,15.09,30.18,Credit Card
+28-07-2023 02:42,292167,Anita Carlson,Pakoras,skin,1,13.74,13.74,Credit Card
+04-05-2023 10:27,209384,Elizabeth Martinez,Salads,kid,3,7.42,22.26,Credit Card
+03-07-2023 02:12,127969,Amanda Brock,Coffee,town,1,11.61,11.61,Debit Card
+08-10-2023 21:39,277760,Oscar Duncan,Biryani,talk,5,19.93,99.65,Cash
+06-04-2024 15:53,630170,Kristen Martinez,Ice Cream,race,3,6.39,19.17,Debit Card
+10-03-2024 20:19,446720,April Fuentes,Ice Cream,effort,1,19.44,19.44,Credit Card
+03-05-2023 21:20,665275,John Martinez,Cool Drinks,produce,4,8.89,35.56,Cash
+26-03-2024 06:28,207054,Russell Hall,Fruits,couple,2,17.04,34.08,Debit Card
+18-09-2023 22:28,71793,Cheryl Anthony,Hot Soups,nation,1,19.72,19.72,Credit Card
+04-06-2023 03:13,582460,Steven Johnson,Fruits,really,3,14.86,44.58,Credit Card
+04-07-2023 12:53,11063,Mark Hunter,Hot Soups,difference,4,16.11,64.44,Debit Card
+26-03-2024 18:19,368377,Alexander West,Ice Cream,with,5,17.81,89.05,Cash
+17-08-2023 18:59,163285,Lee Love,Pakoras,rather,5,8.96,44.8,Cash
+09-06-2023 19:45,139611,Amy Prince,Ice Cream,protect,2,11.77,23.54,Cash
+12-06-2023 00:17,557832,Michelle Wilkins,Cool Drinks,improve,5,14.18,70.9,Cash
+21-02-2024 22:09,468662,Lisa Horton,Hot Beverages,I,1,17.42,17.42,Debit Card
+19-01-2024 12:19,591871,Sheila Cook,Biryani,who,5,17.62,88.1,Credit Card
+18-11-2023 16:29,199278,Brian Gardner,Curries,form,3,17.36,52.08,Debit Card
+24-03-2024 19:45,587473,Caitlin Haynes,Cool Drinks,against,1,7.38,7.38,Debit Card
+13-03-2024 17:53,197277,Andrew Smith,Cool Drinks,career,1,15.99,15.99,Cash
+21-10-2023 12:21,732828,Matthew Anderson,Hot Beverages,simply,4,8.34,33.36,Cash
+12-12-2023 20:38,309850,Miranda Brown,Hot Beverages,even,4,8.2,32.8,Debit Card
+21-10-2023 02:53,576503,Mark Vega,Curries,computer,1,6.87,6.87,Cash
+01-06-2023 22:28,372169,Jeffery Reyes,Salads,tonight,3,11.16,33.48,Debit Card
+27-01-2024 13:32,532728,Nicolas Thompson,Hot Beverages,draw,1,19.33,19.33,Debit Card
+10-12-2023 13:59,863933,Kenneth Rogers,Hot Beverages,maintain,5,18.51,92.55,Cash
+18-10-2023 20:52,155900,James Brady,Biryani,wrong,5,13.69,68.45,Debit Card
+13-11-2023 20:56,39274,Justin Owens,Biryani,than,5,17.37,86.85,Debit Card
+16-08-2023 03:19,538101,Ashley Gray,Hot Soups,staff,5,16.09,80.45,Cash
+03-08-2023 09:49,291570,Lauren Fisher,Coffee,floor,3,6.65,19.95,Credit Card
+08-09-2023 12:01,712225,Justin Watts,Pakoras,reflect,5,10.32,51.6,Debit Card
+04-10-2023 16:58,923323,Ryan Cohen,Roti,range,4,18.87,75.48,Cash
+29-03-2024 03:51,958101,Lisa Davis,Fruits,may,3,16.74,50.22,Cash
+09-03-2024 15:04,82751,Taylor Arnold,Cool Drinks,common,4,7.63,30.52,Debit Card
+03-01-2024 10:44,549594,Dennis Davidson,Roti,area,5,16.56,82.8,Cash
+18-04-2023 08:03,489399,Casey Horton,Ice Cream,decision,3,15.43,46.29,Cash
+15-06-2023 18:59,308352,Jesse Reynolds,Fruits,sell,1,17.48,17.48,Cash
+24-05-2023 21:28,90269,Ann Shaffer,Fruits,executive,1,19.52,19.52,Credit Card
+23-08-2023 09:06,336037,Regina Phillips,Coffee,gas,3,17.8,53.4,Cash
+23-05-2023 04:03,751452,Christopher Smith,Fruits,offer,1,18.27,18.27,Cash
+09-12-2023 21:45,115915,Kelly Shelton,Biryani,here,5,16.74,83.7,Credit Card
+31-08-2023 14:41,515184,Tina Taylor,Tea,doctor,1,12.12,12.12,Credit Card
+09-04-2023 21:21,464872,Michael Long,Cool Drinks,he,1,14.57,14.57,Credit Card
+03-07-2023 21:27,134961,Jesus Collins,Coffee,question,5,19.18,95.9,Cash
+13-01-2024 09:52,554003,Diamond Potts,Hot Beverages,gas,4,14.55,58.2,Credit Card
+09-03-2024 22:21,320269,Travis Lewis,Cool Drinks,suffer,2,13.86,27.72,Cash
+07-11-2023 01:33,165384,Heather Smith,Curries,evidence,5,11.59,57.95,Credit Card
+17-09-2023 21:47,771511,Donald Chen,Pakoras,central,5,17.23,86.15,Debit Card
+04-01-2024 22:00,227596,Alan Clark,Biryani,nearly,3,13.82,41.46,Credit Card
+09-07-2023 07:54,938933,Kristopher Gray,Hot Soups,despite,1,18.65,18.65,Debit Card
+27-03-2024 18:49,495230,Kaitlin Crawford MD,Cool Drinks,environment,5,18.05,90.25,Credit Card
+01-02-2024 04:20,380641,Steve Larson,Curries,cell,3,6.09,18.27,Credit Card
+31-07-2023 20:16,135057,April Romero,Coffee,write,2,10.96,21.92,Debit Card
+03-07-2023 23:08,664033,Jessica Stevens,Pakoras,hold,4,14.26,57.04,Cash
+04-02-2024 13:29,968698,Courtney Schwartz,Hot Beverages,amount,1,9.25,9.25,Debit Card
+10-02-2024 13:04,246692,Alexis Valentine,Biryani,sort,1,14.56,14.56,Debit Card
+26-04-2023 10:22,515351,Maria Murphy,Cool Drinks,though,5,6.47,32.35,Credit Card
+24-03-2024 18:15,559490,Katherine Reese,Salads,practice,4,12.98,51.92,Debit Card
+26-01-2024 16:00,429678,Cole Knox,Biryani,marriage,3,6.86,20.58,Debit Card
+04-12-2023 03:16,923173,Dorothy Rose,Roti,dinner,5,15.39,76.95,Debit Card
+13-07-2023 17:08,401873,Kevin Taylor,Coffee,leg,4,13.71,54.84,Debit Card
+27-01-2024 07:06,484287,Troy Curry,Hot Beverages,already,1,14.15,14.15,Credit Card
+07-03-2024 13:50,104133,Sarah Taylor,Fruits,any,4,15.84,63.36,Credit Card
+10-12-2023 08:20,247475,Dale Hunt,Hot Beverages,eye,3,18.34,55.02,Credit Card
+02-10-2023 11:56,125751,Christopher Kaiser,Biryani,scientist,2,11.41,22.82,Debit Card
+30-11-2023 17:49,262568,Kelly Gomez,Biryani,real,4,6.36,25.44,Credit Card
+23-12-2023 01:18,7845,Erica Lang,Roti,truth,3,8.85,26.55,Credit Card
+03-09-2023 17:23,827793,Brian Jennings,Coffee,couple,3,15.63,46.89,Debit Card
+11-10-2023 20:04,831848,Laura Evans,Curries,sell,2,13.84,27.68,Credit Card
+11-07-2023 13:34,57626,Jordan Foster,Tea,up,2,19.5,39,Cash
+15-05-2023 21:10,818239,Jacob Mcgee,Ice Cream,near,4,11.95,47.8,Debit Card
+10-12-2023 02:06,584449,Brittany Wagner,Hot Beverages,prove,4,12.6,50.4,Cash
+29-07-2023 12:08,870603,Thomas Hardin,Tea,fear,2,5.5,11,Credit Card
+06-03-2024 19:29,678612,Richard Jackson,Cool Drinks,apply,5,8.88,44.4,Credit Card
+22-08-2023 16:42,294946,Katelyn Mcclain,Hot Soups,price,2,19.94,39.88,Credit Card
+21-02-2024 18:57,927858,Adam Lloyd,Roti,floor,1,11.58,11.58,Cash
+01-08-2023 15:06,832829,Juan Vazquez,Pakoras,yard,1,9.45,9.45,Credit Card
+20-09-2023 07:47,742451,Leslie Hayden,Pakoras,television,2,17.39,34.78,Debit Card
+15-12-2023 22:15,556400,Dustin Flores,Hot Beverages,some,4,9.4,37.6,Debit Card
+24-08-2023 05:30,689465,Caleb Turner,Coffee,side,5,12.22,61.1,Cash
+19-08-2023 07:32,839606,Alicia Rodriguez,Coffee,ago,1,6.84,6.84,Credit Card
+07-07-2023 05:08,855529,Laura Sanchez,Pakoras,blue,3,14.02,42.06,Cash
+19-08-2023 19:06,546941,Brooke Smith,Hot Soups,size,2,19.37,38.74,Debit Card
+04-03-2024 09:36,419995,David Andrews,Fruits,practice,1,19.05,19.05,Debit Card
+03-10-2023 10:03,381642,Jamie Mueller,Curries,authority,1,7.77,7.77,Cash
+06-12-2023 03:25,96215,Anthony Wright,Curries,source,1,11.69,11.69,Cash
+18-11-2023 09:20,823597,Bryan Richardson,Curries,order,1,18.32,18.32,Debit Card
+27-09-2023 18:24,520947,Daniel Martin,Hot Soups,drug,4,9.3,37.2,Cash
+20-09-2023 04:06,818357,Jane Morgan,Pakoras,during,2,14.51,29.02,Credit Card
+29-10-2023 06:39,37203,Matthew Fleming,Curries,though,5,18.99,94.95,Cash
+29-05-2023 20:33,874005,Vincent Lee,Salads,car,3,9.82,29.46,Debit Card
+19-04-2023 03:25,848977,Amy Young,Salads,occur,4,16.34,65.36,Cash
+08-12-2023 03:05,207490,Elizabeth Harris,Curries,fish,1,7.65,7.65,Cash
+07-02-2024 11:53,620941,Anne Newman,Curries,ten,2,14.57,29.14,Credit Card
+08-05-2023 04:17,154332,Justin Shannon,Ice Cream,heart,1,5.25,5.25,Debit Card
+05-02-2024 10:12,549661,Patricia Morales,Biryani,kind,4,19.25,77,Credit Card
+15-10-2023 17:53,833612,Alex Ford,Hot Beverages,series,2,10.07,20.14,Cash
+03-01-2024 05:13,654393,Andrew Gray,Biryani,too,2,9.14,18.28,Credit Card
+23-10-2023 19:07,188685,Daniel Henderson,Roti,mind,1,19.29,19.29,Debit Card
+20-03-2024 22:09,301993,Maria Williamson,Salads,citizen,4,11.97,47.88,Debit Card
+08-10-2023 20:55,455424,Andrew Molina,Hot Beverages,grow,2,19.61,39.22,Debit Card
+11-03-2024 06:10,315390,Jamie Harris,Cool Drinks,offer,3,7.4,22.2,Debit Card
+01-09-2023 03:57,16493,Brenda Neal,Tea,spend,3,14.49,43.47,Debit Card
+18-03-2024 12:01,519434,Vanessa Hill,Fruits,Mrs,1,16.48,16.48,Cash
+31-10-2023 12:55,60181,Evan Klein,Hot Beverages,fact,3,6.43,19.29,Debit Card
+23-06-2023 15:53,803353,Christine Coleman,Salads,form,4,6.84,27.36,Debit Card
+05-11-2023 18:30,911637,Mark Wells,Curries,opportunity,4,14.88,59.52,Cash
+16-03-2024 05:28,404701,Richard Mccarty,Salads,chance,1,7.16,7.16,Credit Card
+28-08-2023 08:30,535660,Joseph Austin,Hot Soups,current,2,17.38,34.76,Cash
+16-11-2023 20:00,870946,Sergio Moreno,Biryani,have,1,9.99,9.99,Debit Card
+01-03-2024 18:58,932993,Theresa Fisher,Fruits,operation,2,17.61,35.22,Debit Card
+16-09-2023 02:25,729705,Kristin Woods,Coffee,between,4,11.91,47.64,Debit Card
+15-09-2023 07:00,331733,Roger Chavez,Coffee,figure,3,11.03,33.09,Cash
+25-10-2023 11:09,774904,Breanna Fernandez,Hot Beverages,staff,1,17.11,17.11,Credit Card
+24-07-2023 12:05,777276,Travis Lynch,Hot Soups,activity,4,5.61,22.44,Debit Card
+16-12-2023 11:58,376907,Ian Curry,Roti,teacher,2,5.76,11.52,Cash
+26-09-2023 11:56,81751,Adam Diaz,Pakoras,future,1,12.85,12.85,Credit Card
+11-03-2024 23:17,888391,Vanessa Washington,Fruits,time,2,8.31,16.62,Cash
+02-12-2023 04:12,261634,Don Moon,Hot Beverages,test,3,10.38,31.14,Debit Card
+22-08-2023 00:01,391388,Kathryn Campbell,Coffee,Mrs,3,18.61,55.83,Debit Card
+18-07-2023 12:23,804960,Timothy Ross,Pakoras,accept,5,19.49,97.45,Credit Card
+28-11-2023 22:15,550085,Matthew Hoover,Hot Beverages,price,5,14.33,71.65,Credit Card
+11-06-2023 10:00,813963,Gabrielle Smith,Salads,local,3,8.93,26.79,Cash
+24-08-2023 21:22,238439,Jeffrey Garcia,Coffee,citizen,3,18.43,55.29,Credit Card
+28-02-2024 11:13,697058,John Williams,Biryani,check,2,17.17,34.34,Credit Card
+07-03-2024 11:40,84819,Sarah Nguyen,Ice Cream,read,1,18.34,18.34,Cash
+08-06-2023 20:11,172823,Michael Lopez,Cool Drinks,nor,4,13.2,52.8,Cash
+16-01-2024 09:23,866116,Anthony Davis,Roti,place,3,6.63,19.89,Debit Card
+01-02-2024 05:29,840878,Joseph Adams,Curries,while,1,16.38,16.38,Credit Card
+15-09-2023 12:35,706695,Jennifer Mccarty,Pakoras,natural,3,19.14,57.42,Cash
+24-06-2023 17:26,483536,Christian Harris,Cool Drinks,story,3,17.43,52.29,Debit Card
+25-11-2023 06:38,932225,Leslie Thompson,Hot Beverages,box,3,10.25,30.75,Debit Card
+24-11-2023 01:43,626497,William Perry,Biryani,current,1,6.44,6.44,Cash
+09-09-2023 09:33,728075,Cassandra Patterson,Tea,structure,4,18.13,72.52,Debit Card
+11-04-2023 08:59,920416,Daniel Orozco,Ice Cream,issue,1,19.66,19.66,Credit Card
+02-01-2024 19:48,6126,Michael Fletcher,Hot Beverages,pressure,1,19.98,19.98,Cash
+13-02-2024 04:56,768286,James Ellison,Curries,industry,4,9.62,38.48,Debit Card
+26-07-2023 11:30,413337,Michael Fry II,Pakoras,star,3,16.2,48.6,Cash
+24-05-2023 11:00,836889,Brittany Barron,Salads,PM,5,9.42,47.1,Credit Card
+19-10-2023 19:48,72733,Ruth Townsend,Roti,late,1,16.56,16.56,Debit Card
+05-07-2023 05:29,729973,Jason Fields,Pakoras,treatment,1,18.49,18.49,Debit Card
+01-08-2023 11:43,601735,Ashley Smith,Coffee,listen,5,7.38,36.9,Cash
+28-06-2023 00:05,636102,Mr. Mark Johnson,Cool Drinks,participant,3,6.36,19.08,Cash
+11-03-2024 09:43,396712,Ronald Anderson,Ice Cream,three,3,8.33,24.99,Credit Card
+28-07-2023 21:12,342638,Amy Spencer,Hot Soups,individual,1,10.17,10.17,Credit Card
+28-01-2024 23:54,621098,Frank Summers,Biryani,perform,2,11.44,22.88,Credit Card
+13-08-2023 09:27,874974,Daniel Thomas,Coffee,leg,5,11.66,58.3,Cash
+30-12-2023 03:04,984864,Jeffrey Grimes,Biryani,lose,5,7.88,39.4,Credit Card
+27-06-2023 11:10,213513,Michelle Miller,Fruits,day,2,16.28,32.56,Debit Card
+30-05-2023 00:23,382805,Joseph Wright,Ice Cream,down,3,12.65,37.95,Debit Card
+15-02-2024 23:34,341424,Elizabeth Schaefer,Roti,media,3,18.54,55.62,Credit Card
+03-03-2024 01:20,117826,Kelsey Woodward,Cool Drinks,business,2,11.02,22.04,Debit Card
+09-08-2023 12:18,204004,Michael Medina,Tea,operation,2,10.97,21.94,Credit Card
+29-08-2023 08:46,615548,Malik White,Coffee,detail,2,12.94,25.88,Debit Card
+10-05-2023 23:53,80031,Erin Gomez,Cool Drinks,appear,1,8.26,8.26,Cash
+29-10-2023 04:57,294850,Lee Ferguson,Hot Beverages,find,5,10.94,54.7,Debit Card
+20-05-2023 17:16,70187,Eric Martin,Fruits,game,1,11.91,11.91,Credit Card
+20-05-2023 23:26,884581,Tami Ramirez,Salads,on,4,9.36,37.44,Cash
+19-01-2024 19:13,778269,Deborah Miller,Curries,light,1,11.37,11.37,Cash
+21-02-2024 17:24,280851,Jacob Sims,Roti,much,3,8.32,24.96,Debit Card
+05-10-2023 18:41,484281,Erik Bailey,Biryani,without,2,5.5,11,Credit Card
+04-07-2023 19:28,550732,Garrett Dodson,Hot Soups,save,1,15.87,15.87,Cash
+21-12-2023 02:16,454548,David Chambers,Curries,try,3,11.29,33.87,Credit Card
+20-01-2024 03:56,463207,Gregory Jones,Biryani,institution,2,17.51,35.02,Cash
+02-11-2023 20:09,11923,Cheryl Porter,Biryani,sometimes,3,18.32,54.96,Cash
+12-04-2023 08:05,61280,Philip Acosta,Ice Cream,stop,5,16.85,84.25,Credit Card
+26-06-2023 03:57,787796,Kim Montgomery,Salads,eye,5,16.64,83.2,Credit Card
+10-02-2024 12:54,946402,Stacey Stevens,Roti,season,1,14,14,Debit Card
+23-12-2023 05:53,689337,Micheal Gaines,Biryani,evening,4,15.82,63.28,Debit Card
+27-12-2023 00:28,378584,Kelly Vance,Roti,once,2,10.66,21.32,Cash
+31-10-2023 03:25,88155,Andrew Barnett,Biryani,support,5,6.78,33.9,Credit Card
+05-02-2024 14:15,583637,Alejandra West,Hot Beverages,Mr,3,5.94,17.82,Cash
+05-06-2023 11:37,888626,Scott Thomas,Cool Drinks,manage,2,9.97,19.94,Credit Card
+25-07-2023 22:08,937428,Robert Burgess,Pakoras,popular,4,12.21,48.84,Debit Card
+28-11-2023 02:45,442735,Sara Daniels,Roti,positive,1,18.44,18.44,Cash
+18-06-2023 04:10,121137,Wayne Harrison,Salads,political,3,12.77,38.31,Cash
+14-05-2023 16:39,714845,Christy Adams,Fruits,performance,3,11.3,33.9,Debit Card
+15-01-2024 06:22,392170,Ann Benjamin,Curries,imagine,5,8.85,44.25,Debit Card
+05-07-2023 06:22,116528,Frank Wright,Tea,with,4,8.22,32.88,Cash
+03-12-2023 09:51,404730,Nicholas Pratt,Hot Beverages,government,2,7.01,14.02,Debit Card
+21-09-2023 07:01,350411,Mary Woods,Pakoras,save,2,15.15,30.3,Debit Card
+13-04-2023 09:04,801256,Sarah Wright,Salads,trip,3,8.39,25.17,Cash
+10-07-2023 00:25,500610,Theodore Cruz,Coffee,student,3,19.03,57.09,Cash
+22-06-2023 04:58,60144,Wesley Vasquez,Salads,film,5,15.92,79.6,Credit Card
+05-02-2024 21:17,279732,Larry Jones,Curries,near,1,16.52,16.52,Credit Card
+15-04-2023 07:10,77521,Gina Mcdonald,Cool Drinks,project,2,16.47,32.94,Cash
+26-01-2024 12:24,374054,Joy Keller,Biryani,operation,4,8.83,35.32,Debit Card
+07-09-2023 12:24,431024,Tyler Stone,Tea,nor,2,5,10,Cash
+28-12-2023 02:42,395107,Jodi Rush,Roti,within,2,17.22,34.44,Credit Card
+17-06-2023 08:28,415384,Teresa Bridges,Cool Drinks,they,5,7.48,37.4,Credit Card
+21-05-2023 13:31,722344,Lydia Diaz,Cool Drinks,likely,2,18.52,37.04,Cash
+21-03-2024 07:06,191757,Kari Williams,Ice Cream,can,2,12.35,24.7,Debit Card
+08-08-2023 04:20,661404,John Hatfield,Tea,technology,2,19.04,38.08,Credit Card
+03-01-2024 07:56,749908,Mathew Martin,Hot Beverages,indeed,3,7.41,22.23,Debit Card
+04-07-2023 00:01,703950,Raymond Carrillo DVM,Tea,young,5,18.28,91.4,Credit Card
+06-11-2023 01:11,736344,Brenda Solis,Biryani,manager,2,19.96,39.92,Debit Card
+21-03-2024 11:16,32215,Lisa Farmer,Fruits,thought,1,18.13,18.13,Cash
+08-12-2023 03:07,63974,Jordan Cochran,Roti,power,3,5.58,16.74,Cash
+23-02-2024 04:02,1652,Sean Riley,Curries,tree,2,5.94,11.88,Cash
+12-11-2023 22:12,932854,Robert Smith,Hot Beverages,yard,1,10.46,10.46,Credit Card
+07-11-2023 08:08,213990,Teresa Rice,Roti,rule,4,11.25,45,Cash
+30-04-2023 15:21,299053,Michael Wolfe,Fruits,play,2,15.44,30.88,Credit Card
+24-06-2023 23:06,200524,Lauren Mills,Ice Cream,also,1,15.79,15.79,Credit Card
+11-02-2024 10:58,707338,Richard Shea,Curries,property,4,6.24,24.96,Cash
+17-03-2024 05:47,628014,Ethan Tate,Fruits,rather,4,16,64,Debit Card
+01-10-2023 16:35,968335,Brian Watson,Biryani,collection,3,13.67,41.01,Cash
+24-04-2023 05:14,745900,Joseph Smith,Fruits,gun,2,8.36,16.72,Cash
+05-04-2024 17:14,42986,Bridget Sampson,Cool Drinks,song,1,5.75,5.75,Credit Card
+22-05-2023 01:56,48466,Ashley Chavez,Salads,American,1,8.71,8.71,Cash
+16-06-2023 18:08,229812,Timothy Torres,Fruits,yet,4,13.65,54.6,Debit Card
+17-08-2023 07:48,755614,Maurice Lucas,Pakoras,one,1,17.21,17.21,Credit Card
+04-01-2024 17:08,361959,Joshua Alexander,Biryani,imagine,2,8.2,16.4,Cash
+16-03-2024 11:25,783508,Kristina Rodriguez,Ice Cream,reason,2,11.32,22.64,Credit Card
+21-10-2023 08:00,685086,Jose Perkins,Roti,my,5,16.26,81.3,Debit Card
+02-10-2023 03:00,765317,Scott Day,Biryani,present,2,12.3,24.6,Debit Card
+08-12-2023 01:09,464332,Jeremy Spence,Hot Beverages,law,5,18.18,90.9,Credit Card
+01-10-2023 12:40,92889,Sheila Glover,Hot Beverages,head,4,10.14,40.56,Debit Card
+24-08-2023 13:44,234825,Christina Shaw,Hot Soups,eye,3,9.79,29.37,Credit Card
+11-09-2023 16:02,20448,Kelli Rubio,Hot Soups,open,3,15.84,47.52,Credit Card
+19-09-2023 07:36,777018,Emily Kelly,Coffee,hear,2,9.74,19.48,Cash
+01-05-2023 03:48,905074,Ashley Braun,Cool Drinks,effect,5,15.5,77.5,Debit Card
+04-05-2023 05:46,464649,Kelsey Carr,Fruits,next,4,9.95,39.8,Debit Card
+09-10-2023 01:30,979032,Bridget Rodriguez,Roti,because,3,9.34,28.02,Cash
+28-06-2023 08:44,860989,Julia Santos,Salads,action,2,16.01,32.02,Credit Card
+30-10-2023 09:23,777664,Brooke Wilson,Biryani,about,3,6.09,18.27,Cash
+26-05-2023 14:04,543824,Anthony Allen,Salads,ability,4,14.39,57.56,Cash
+30-10-2023 06:19,755718,Joan Lopez,Hot Beverages,floor,3,11.65,34.95,Cash
+10-02-2024 12:43,750621,Janet Black,Biryani,for,1,18.59,18.59,Credit Card
+08-03-2024 23:48,199177,Scott Sharp,Ice Cream,professional,1,14.66,14.66,Credit Card
+11-11-2023 22:08,129363,Jacqueline Maynard,Roti,evening,5,6.95,34.75,Credit Card
+30-05-2023 21:55,905074,Phillip Young,Fruits,remember,4,17.98,71.92,Cash
+01-02-2024 18:55,853361,Dawn Johnson,Hot Beverages,education,4,6.01,24.04,Credit Card
+24-11-2023 23:03,37172,Debbie Nguyen,Biryani,each,1,6.46,6.46,Cash
+23-10-2023 10:42,614423,Brian Wilson,Hot Beverages,trip,1,15.42,15.42,Debit Card
+11-08-2023 07:46,692448,Mr. Christopher Weeks,Coffee,nothing,3,17.98,53.94,Credit Card
+26-03-2024 15:55,463301,Harry Santos,Ice Cream,ball,5,16.71,83.55,Credit Card
+19-04-2023 15:11,848233,Maria Roach,Fruits,rest,4,5.55,22.2,Debit Card
+25-01-2024 20:05,480522,Jacqueline Davis,Roti,answer,2,15.25,30.5,Cash
+14-01-2024 06:02,156357,David Scott,Biryani,sport,3,9.86,29.58,Debit Card
+05-02-2024 14:01,694594,Paula Bond,Biryani,benefit,3,7.66,22.98,Debit Card
+16-06-2023 20:24,871464,James Walker,Fruits,money,5,7.49,37.45,Credit Card
+09-08-2023 21:13,462805,Robert Mcbride,Pakoras,million,2,8.3,16.6,Cash
+18-07-2023 06:29,552170,Christopher Wang,Tea,ago,3,11.85,35.55,Debit Card
+06-05-2023 06:58,989750,Julie Baker,Cool Drinks,author,3,10.46,31.38,Debit Card
+26-02-2024 15:12,362965,Michael Owens,Curries,hand,5,16.79,83.95,Cash
+12-01-2024 16:26,157837,Eugene Bell,Curries,minute,5,5.48,27.4,Cash
+26-06-2023 10:00,596821,Elizabeth Scott,Salads,girl,4,7.68,30.72,Cash
+08-10-2023 12:20,691958,Jessica Delacruz,Hot Beverages,vote,1,5.44,5.44,Credit Card
+05-08-2023 10:12,936762,Spencer Lucas,Tea,company,5,13.87,69.35,Credit Card
+22-10-2023 05:21,72045,Ethan Fleming,Biryani,same,1,16.8,16.8,Credit Card
+19-11-2023 02:44,983629,Morgan Sullivan,Curries,yes,2,17.84,35.68,Debit Card
+16-04-2023 02:40,877910,Rebecca White,Ice Cream,camera,4,14.09,56.36,Credit Card
+24-06-2023 21:29,717300,Matthew Rodriguez,Cool Drinks,usually,3,15.73,47.19,Credit Card
+17-11-2023 04:36,164954,Sarah Davis,Curries,I,1,6.48,6.48,Cash
+08-02-2024 19:25,227502,Dennis Miller,Roti,system,3,8.47,25.41,Cash
+24-11-2023 20:52,318780,Javier Gamble,Biryani,serious,4,15.64,62.56,Debit Card
+10-02-2024 04:19,328884,Tanya Lee,Curries,senior,2,14.51,29.02,Cash
+14-10-2023 08:30,85395,Sheila Stephens,Hot Beverages,political,2,11.16,22.32,Credit Card
+29-10-2023 16:47,935630,James Washington,Biryani,able,4,7.35,29.4,Debit Card
+18-06-2023 04:09,117118,Cynthia Short,Cool Drinks,film,3,17.85,53.55,Cash
+15-11-2023 15:23,48571,Jaclyn Camacho,Roti,level,1,9.34,9.34,Cash
+30-12-2023 07:31,255360,Laurie Peterson,Hot Beverages,skin,5,19.11,95.55,Credit Card
+22-02-2024 09:20,715200,Bryan Evans,Curries,try,5,5.92,29.6,Debit Card
+24-01-2024 17:26,157513,Keith Stokes,Hot Beverages,generation,4,8.33,33.32,Credit Card
+29-07-2023 07:48,502752,Paul Little,Hot Soups,direction,5,8.65,43.25,Debit Card
+20-07-2023 07:35,997716,Joshua Lewis,Tea,in,4,11.2,44.8,Debit Card
+26-03-2024 03:40,774110,Chloe Allen MD,Salads,somebody,1,9.79,9.79,Debit Card
+17-03-2024 03:57,923339,Brandy Webb,Fruits,brother,2,13.44,26.88,Debit Card
+10-02-2024 20:23,484156,William Hall,Hot Beverages,institution,3,7.1,21.3,Cash
+19-03-2024 14:47,237427,Teresa Hart,Salads,several,5,14.6,73,Credit Card
+09-07-2023 13:05,118054,Matthew Joseph,Pakoras,power,1,7.85,7.85,Debit Card
+11-01-2024 22:54,120021,Dennis Decker,Roti,boy,5,9.56,47.8,Cash
+09-01-2024 13:50,798207,James Lawrence,Roti,sing,5,8.12,40.6,Debit Card
+07-05-2023 00:40,341189,Patrick Harrington II,Salads,chance,4,6.04,24.16,Credit Card
+26-05-2023 00:44,492517,David Luna,Ice Cream,rock,3,15.75,47.25,Cash
+11-02-2024 18:06,78012,Robert Carter,Roti,game,4,16.09,64.36,Debit Card
+18-04-2023 13:15,385334,David Thompson,Ice Cream,general,4,15.95,63.8,Cash
+28-04-2023 12:43,981113,Anne Stevens,Ice Cream,best,4,19.92,79.68,Debit Card
+18-06-2023 19:05,154341,Doris Caldwell,Ice Cream,each,4,12.58,50.32,Cash
+28-04-2023 20:52,736972,Joseph Johnson,Cool Drinks,together,2,16.22,32.44,Debit Card
+19-02-2024 23:14,970337,Jon Jones,Roti,visit,1,13.78,13.78,Debit Card
+23-07-2023 07:37,331537,Carrie Daniels,Coffee,difficult,4,18.25,73,Credit Card
+14-01-2024 04:03,653273,Mario Nelson,Hot Beverages,bar,1,19.61,19.61,Credit Card
+15-09-2023 14:09,548798,James Clements,Tea,activity,5,13.8,69,Credit Card
+29-04-2023 11:04,254927,Andres Rivera,Salads,shoulder,4,19.16,76.64,Debit Card
+12-11-2023 07:24,666980,Wesley Atkins,Biryani,serve,1,15.14,15.14,Credit Card
+24-06-2023 13:59,181529,Austin Fernandez,Cool Drinks,two,4,15.7,62.8,Cash
+07-06-2023 11:54,83631,Gary Harris,Fruits,good,3,10.56,31.68,Debit Card
+01-09-2023 21:37,775116,Brent Martinez,Hot Soups,attention,3,11.09,33.27,Cash
+23-12-2023 12:20,536214,Tabitha Santiago,Biryani,management,1,6.34,6.34,Cash
+28-07-2023 21:07,596124,William Davidson,Tea,good,2,19.46,38.92,Debit Card
+20-11-2023 09:26,442540,Jeremy Parker,Hot Beverages,financial,1,14.21,14.21,Cash
+06-09-2023 22:14,540279,Darius Benitez,Hot Soups,change,2,16.98,33.96,Credit Card
+21-08-2023 09:53,674551,Ronald Williams,Tea,politics,5,16.68,83.4,Cash
+08-08-2023 03:04,881508,Anthony Velasquez,Coffee,whether,2,19.43,38.86,Debit Card
+10-01-2024 22:56,429198,Rose Lee,Biryani,ok,4,7.22,28.88,Cash
+30-09-2023 13:32,724906,Michael Collins,Tea,out,5,6.4,32,Cash
+09-10-2023 06:56,18871,Rachel Pratt,Roti,order,1,19.73,19.73,Debit Card
+23-02-2024 22:24,718470,Frank West,Curries,plan,5,9.97,49.85,Cash
+04-02-2024 23:49,582992,Lisa Joyce,Roti,bill,3,8.2,24.6,Debit Card
+27-11-2023 05:11,373727,Daniel Parks,Biryani,central,2,12.56,25.12,Debit Card
+23-07-2023 05:49,751080,Rose Schwartz,Coffee,every,4,10.42,41.68,Debit Card
+06-05-2023 23:43,903833,Michelle Anderson,Cool Drinks,worry,4,10.15,40.6,Cash
+16-12-2023 23:27,29907,Hannah Sparks,Biryani,sister,3,16.63,49.89,Debit Card
+03-06-2023 23:23,528078,Joseph Foster,Salads,current,1,13.34,13.34,Cash
+20-10-2023 00:04,900364,Mason Beltran,Roti,radio,1,15.15,15.15,Cash
+01-03-2024 11:25,60575,Misty Rivera,Cool Drinks,force,2,10.69,21.38,Cash
+18-11-2023 10:21,24775,Gary Norris,Hot Beverages,because,3,13.31,39.93,Cash
+15-05-2023 09:49,530878,Daniel Page,Cool Drinks,bill,5,14.03,70.15,Debit Card
+26-08-2023 06:31,499516,Brian Woodard,Hot Soups,industry,4,8.32,33.28,Debit Card
+28-07-2023 12:30,952099,Christine Macias,Tea,ready,4,9.63,38.52,Credit Card
+19-02-2024 11:38,149969,Jason Cain,Curries,resource,3,16.35,49.05,Debit Card
+04-02-2024 22:25,523103,Jason Ashley,Roti,himself,5,6.11,30.55,Debit Card
+06-04-2024 02:27,165102,Jacob Potter,Fruits,pay,2,13.04,26.08,Cash
+08-05-2023 08:58,277668,Ryan Baker,Cool Drinks,source,2,5.6,11.2,Credit Card
+24-06-2023 17:36,808270,Kathleen Mejia,Salads,after,4,9.13,36.52,Credit Card
+12-08-2023 20:08,158884,Elizabeth Clark,Pakoras,country,4,12.67,50.68,Credit Card
+23-10-2023 00:32,941588,Robert Benson,Roti,serious,4,19.11,76.44,Credit Card
+28-03-2024 08:24,549116,Jeffrey Barton,Fruits,compare,4,19.42,77.68,Credit Card
+25-11-2023 18:59,228270,Steven Williams,Biryani,end,2,9.9,19.8,Cash
+28-04-2023 23:29,477074,Katherine Giles,Cool Drinks,garden,1,10.45,10.45,Debit Card
+05-11-2023 21:20,77472,Michelle Gilbert,Roti,want,3,17.96,53.88,Credit Card
+28-02-2024 21:20,52908,Heather Roberts,Hot Beverages,company,4,15.67,62.68,Debit Card
+18-02-2024 02:04,862469,Raymond Maddox,Hot Beverages,lead,2,10.45,20.9,Debit Card
+09-12-2023 08:27,922796,Austin Allison,Hot Beverages,interview,2,18.17,36.34,Debit Card
+16-04-2023 12:46,980930,Jeremy Wood,Salads,weight,3,5.66,16.98,Cash
+27-01-2024 22:50,627054,Jennifer Rojas,Hot Beverages,laugh,2,7.39,14.78,Credit Card
+11-08-2023 11:59,304403,Walter Silva,Tea,game,2,13.94,27.88,Credit Card
+04-03-2024 19:05,735471,Christopher Blake,Cool Drinks,star,5,9.72,48.6,Cash
+14-07-2023 15:34,278916,Kimberly Carr,Tea,place,5,18.8,94,Cash
+06-08-2023 06:51,218973,Michael Lawrence,Tea,response,5,9.93,49.65,Debit Card
+24-02-2024 09:48,360685,Tammy Coleman,Curries,move,2,7.79,15.58,Credit Card
+17-06-2023 14:31,208890,Brenda Jones,Cool Drinks,already,1,10.81,10.81,Cash
+29-05-2023 09:54,864009,Mary Ball,Ice Cream,grow,3,10.03,30.09,Cash
+25-09-2023 11:27,179704,Aaron Mccarthy,Hot Soups,adult,5,9.07,45.35,Credit Card
+09-01-2024 14:05,499463,Lauren Williams,Hot Beverages,with,4,19.7,78.8,Debit Card
+09-08-2023 08:06,381466,Miguel Brown,Tea,might,2,17.62,35.24,Debit Card
+18-05-2023 20:53,225969,Regina Chavez,Ice Cream,wish,1,18.01,18.01,Debit Card
+05-11-2023 17:05,804241,Matthew George,Hot Beverages,western,1,18.02,18.02,Debit Card
+03-11-2023 12:41,898073,Joe Stone,Biryani,himself,4,8.6,34.4,Debit Card
+18-05-2023 05:25,214246,Jasmine Summers,Cool Drinks,example,4,10,40,Credit Card
+12-04-2023 23:54,486780,Kathy Williams,Salads,fish,4,19.02,76.08,Debit Card
+17-05-2023 02:24,973452,Michelle Edwards,Cool Drinks,science,1,13.52,13.52,Debit Card
+31-05-2023 04:23,105447,Darrell Martin,Fruits,large,2,13.81,27.62,Cash
+06-11-2023 07:24,854380,Jennifer Mendoza,Hot Beverages,develop,1,6.7,6.7,Debit Card
+16-08-2023 00:47,827512,Michael Pineda,Pakoras,week,1,11.68,11.68,Cash
+17-02-2024 18:48,566860,Christian Day,Hot Beverages,like,4,10.08,40.32,Debit Card
+27-08-2023 20:38,891691,Timothy Stevens,Tea,baby,5,10.87,54.35,Cash
+30-08-2023 01:03,43553,Robert Wells,Coffee,generation,4,15.13,60.52,Cash
+25-04-2023 21:30,398551,Victor Smith,Salads,music,1,17.1,17.1,Credit Card
+09-01-2024 00:45,307515,Michael Allen,Roti,where,4,14.25,57,Cash
+28-05-2023 21:41,581542,Kevin Foley,Fruits,national,1,18.03,18.03,Debit Card
+27-10-2023 05:58,510648,Zachary Williams,Roti,those,1,9.29,9.29,Credit Card
+12-05-2023 06:46,507580,David Jenkins,Salads,all,4,14.31,57.24,Cash
+13-04-2023 22:56,685167,Chad Wood,Ice Cream,how,3,8.63,25.89,Credit Card
+01-04-2024 00:38,333759,Jonathan Franklin,Ice Cream,training,4,13.93,55.72,Debit Card
+08-02-2024 01:26,837824,Brenda Perry,Roti,direction,2,12.49,24.98,Cash
+09-09-2023 18:44,462877,Bonnie Robinson,Hot Soups,lead,2,18.97,37.94,Debit Card
+21-01-2024 09:31,987574,Ashley Smith,Biryani,quality,2,8.87,17.74,Cash
+11-10-2023 21:48,657826,Renee Bowen,Biryani,choice,5,13.17,65.85,Debit Card
+06-12-2023 15:30,883745,Marissa Gill,Biryani,remember,5,18.12,90.6,Credit Card
+08-06-2023 08:23,957286,Justin Johnson,Cool Drinks,determine,4,11.68,46.72,Credit Card
+29-02-2024 02:55,494975,Lisa Watkins,Roti,will,3,17.32,51.96,Cash
+12-11-2023 00:28,799887,Gregory Townsend,Biryani,mission,2,6.93,13.86,Credit Card
+28-04-2023 20:51,100885,Elizabeth Mitchell,Salads,very,4,9.69,38.76,Debit Card
+15-01-2024 03:53,553227,Paul Black,Roti,production,2,13.9,27.8,Credit Card
+14-10-2023 02:49,493906,Kyle Smith,Curries,control,2,18.55,37.1,Debit Card
+03-02-2024 12:54,576849,Jeremy Boyd,Biryani,work,3,16.38,49.14,Credit Card
+11-03-2024 13:50,978760,Tiffany Nichols,Cool Drinks,manager,3,14.18,42.54,Debit Card
+07-02-2024 05:33,618028,Becky Decker,Roti,shake,4,10.1,40.4,Cash
+25-01-2024 15:24,998210,Kristen Mcintyre,Hot Beverages,government,4,9.5,38,Debit Card
+10-11-2023 02:43,156683,Melissa Martinez,Curries,fact,5,6.58,32.9,Credit Card
+20-10-2023 15:03,472761,Michael Conner II,Biryani,response,5,9.37,46.85,Credit Card
+20-05-2023 19:31,890154,Charles Dorsey,Salads,our,5,6.78,33.9,Cash
+29-03-2024 05:34,357872,Jonathan Fleming,Cool Drinks,old,2,11.68,23.36,Credit Card
+04-06-2023 13:38,567773,Crystal Boone,Salads,somebody,3,9.88,29.64,Cash
+17-10-2023 20:14,936476,John Bishop,Curries,after,4,14,56,Credit Card
+10-03-2024 04:26,805970,Brooke Romero,Fruits,baby,2,9.3,18.6,Credit Card
+03-06-2023 22:40,297897,Ashley Cortez,Salads,no,4,10.97,43.88,Credit Card
+19-07-2023 19:30,841357,Karla Mitchell,Tea,claim,2,9.24,18.48,Cash
+01-02-2024 16:42,656177,Edward Carter,Curries,Democrat,3,19.82,59.46,Credit Card
+17-12-2023 02:52,653713,Shannon Schaefer,Biryani,image,4,8.96,35.84,Debit Card
+12-04-2023 20:43,710629,Bailey Bell,Ice Cream,floor,3,14.36,43.08,Cash
+26-01-2024 04:01,88642,Shannon George,Biryani,husband,4,19.8,79.2,Debit Card
+17-03-2024 11:58,442336,Candace Wright,Ice Cream,low,2,12.62,25.24,Cash
+01-03-2024 00:44,355554,Carlos Reed,Fruits,reason,2,5.73,11.46,Debit Card
+26-12-2023 19:02,90566,Natasha Newman,Curries,while,2,14.93,29.86,Cash
+12-05-2023 00:07,783334,Angela Bush,Ice Cream,evidence,3,13.93,41.79,Credit Card
+30-10-2023 16:37,31976,Benjamin Donovan,Hot Beverages,third,1,6.29,6.29,Cash
+16-11-2023 23:11,641720,Emily Nelson,Hot Beverages,police,4,9.7,38.8,Debit Card
+12-10-2023 05:55,185510,Mike Rodriguez,Biryani,skill,4,6.25,25,Debit Card
+01-07-2023 13:52,909027,Gary Kemp,Hot Soups,from,2,17.2,34.4,Debit Card
+02-05-2023 05:55,400481,Sandra Johnson,Ice Cream,computer,3,17.41,52.23,Cash
+30-03-2024 10:13,272744,James Jensen,Cool Drinks,time,4,19.29,77.16,Cash
+28-06-2023 00:30,292308,Melissa Evans,Fruits,ago,1,10.66,10.66,Credit Card
+05-10-2023 00:24,216945,Kenneth Evans,Curries,identify,1,16.64,16.64,Debit Card
+15-11-2023 15:30,607077,Cynthia Aguilar,Roti,recent,4,5.35,21.4,Debit Card
+17-01-2024 01:30,640630,Katherine Cooper,Curries,family,2,17.62,35.24,Cash
+04-07-2023 19:55,81583,Matthew Spears,Tea,sea,5,7.75,38.75,Cash
+04-07-2023 07:00,559077,Cole Strickland,Coffee,around,2,16.19,32.38,Cash
+12-07-2023 12:41,502762,Erin Brown,Hot Soups,guess,4,14.05,56.2,Cash
+13-07-2023 02:00,454202,Joshua Jones,Hot Soups,as,5,7.34,36.7,Cash
+22-06-2023 21:13,360935,William Wheeler,Salads,item,4,6.96,27.84,Credit Card
+22-12-2023 08:08,678813,Sara Salas,Curries,fish,3,19.06,57.18,Debit Card
+09-02-2024 23:32,719780,John Kim,Hot Beverages,until,5,14.11,70.55,Debit Card
+26-07-2023 09:23,308659,Lisa Diaz,Pakoras,probably,3,13.86,41.58,Debit Card
+19-02-2024 15:51,925609,Anthony Bryant,Biryani,property,3,8.38,25.14,Debit Card
+16-04-2023 16:33,994530,Mackenzie Porter,Ice Cream,own,5,15.83,79.15,Cash
+28-11-2023 13:12,420069,Megan Gaines,Hot Beverages,song,3,14.13,42.39,Cash
+03-03-2024 20:19,873826,David Pennington,Salads,player,2,13.21,26.42,Credit Card
+06-06-2023 02:33,715676,Gregory Buchanan,Salads,program,2,7.91,15.82,Debit Card
+02-09-2023 16:18,420984,Jennifer Allen,Hot Soups,resource,1,8.01,8.01,Debit Card
+12-05-2023 03:04,446619,Brian Raymond,Salads,middle,5,13.53,67.65,Credit Card
+27-06-2023 20:47,833614,Timothy Jones,Ice Cream,recent,4,10.43,41.72,Cash
+22-02-2024 07:49,744442,Erika Walker,Biryani,color,4,9.06,36.24,Credit Card
+09-05-2023 21:57,824820,Robert Clark,Ice Cream,manage,4,7.69,30.76,Cash
+26-03-2024 21:42,504216,Sophia Davis,Fruits,method,2,16.81,33.62,Credit Card
+13-08-2023 14:58,191875,Mia Gutierrez,Coffee,participant,4,6.39,25.56,Credit Card
+19-03-2024 12:17,5290,Jack Peterson,Salads,century,2,5.96,11.92,Cash
+04-10-2023 22:11,144079,Bonnie Castillo,Biryani,everyone,3,10.71,32.13,Credit Card
+23-03-2024 17:08,893975,Kevin Garza,Salads,scientist,2,19.63,39.26,Credit Card
+06-10-2023 17:42,839689,Alexandra Oliver,Hot Beverages,suffer,5,16.78,83.9,Debit Card
+15-07-2023 01:22,946205,Jenna Robertson,Tea,half,5,14.67,73.35,Credit Card
+01-11-2023 04:09,571359,Debra Webster,Curries,throw,3,5.11,15.33,Credit Card
+18-06-2023 02:35,252958,Jennifer Gonzales,Salads,traditional,2,13.69,27.38,Debit Card
+13-05-2023 14:37,811992,Roberto Foster,Ice Cream,although,3,15.85,47.55,Cash
+19-10-2023 10:16,820285,Peter Anderson,Biryani,success,5,17.15,85.75,Cash
+15-03-2024 13:16,883233,Ashley Herring,Ice Cream,section,3,17.64,52.92,Credit Card
+29-02-2024 08:50,510204,Joe Lopez,Curries,then,5,18.2,91,Credit Card
+27-02-2024 22:16,502568,Nathaniel Bennett,Roti,at,1,9.53,9.53,Cash
+30-11-2023 10:13,197284,Julie Day,Roti,listen,3,9.63,28.89,Cash
+06-10-2023 14:01,79088,Neil Livingston,Curries,poor,4,17.72,70.88,Credit Card
+09-07-2023 15:44,328665,Angelica Smith,Coffee,and,1,19.23,19.23,Cash
+17-08-2023 10:27,55925,Robert Mcclain,Hot Soups,must,5,19.73,98.65,Debit Card
+25-12-2023 14:43,651032,Andrea Collins,Curries,yourself,2,13.73,27.46,Debit Card
+26-09-2023 15:49,458313,Taylor Smith,Pakoras,either,4,15.57,62.28,Credit Card
+22-04-2023 03:31,345280,Edward Sullivan,Salads,base,5,14.37,71.85,Cash
+11-11-2023 17:51,798914,Melvin Wright,Curries,right,2,14.08,28.16,Debit Card
+31-01-2024 12:53,300241,Charles Cook,Roti,approach,2,14.12,28.24,Credit Card
+26-01-2024 20:02,923160,Yvonne Perez,Biryani,threat,3,9.97,29.91,Cash
+17-08-2023 14:49,682994,Norma Joseph,Tea,so,4,17.57,70.28,Cash
+27-01-2024 21:00,429391,Barbara Bush,Roti,risk,2,10.59,21.18,Debit Card
+16-06-2023 09:36,879607,Olivia Ray,Salads,particular,3,9.08,27.24,Cash
+15-07-2023 07:03,199526,Brittany Guerrero,Pakoras,crime,2,19.15,38.3,Debit Card
+14-12-2023 20:17,464911,Kimberly Nichols,Curries,with,1,6.67,6.67,Debit Card
+11-04-2023 14:13,191745,Breanna Gutierrez,Fruits,represent,1,11.45,11.45,Debit Card
+21-11-2023 21:18,358319,Hunter Williamson,Biryani,information,1,12.33,12.33,Credit Card
+29-10-2023 17:37,290471,Connor Lane,Hot Beverages,really,3,18.42,55.26,Cash
+28-07-2023 15:37,842645,Charles Cameron,Tea,test,2,19.91,39.82,Debit Card
+07-11-2023 22:25,498446,Patrick Woodward,Curries,various,3,13.72,41.16,Debit Card
+21-08-2023 23:04,133448,Daniel Wilson,Tea,they,4,19.58,78.32,Debit Card
+12-12-2023 04:35,476710,Christopher Brooks,Biryani,still,3,9.29,27.87,Credit Card
+27-02-2024 16:30,575118,Sara Dixon,Curries,fire,5,12.92,64.6,Credit Card
+11-04-2023 15:59,233090,Jennifer Phillips,Salads,network,3,6.77,20.31,Debit Card
+26-11-2023 11:23,865491,Brandon Clarke,Biryani,herself,4,6.79,27.16,Debit Card
+30-04-2023 02:10,468933,David Stone,Salads,on,2,10.31,20.62,Cash
+23-07-2023 20:25,380233,Lisa Wilkerson,Coffee,then,1,11.17,11.17,Credit Card
+09-09-2023 17:34,547991,Erika Smith,Pakoras,offer,5,17.96,89.8,Debit Card
+29-01-2024 02:33,794128,Daisy Singh,Hot Beverages,compare,5,5.25,26.25,Debit Card
+11-09-2023 19:19,372314,Vicki Gray,Coffee,gas,5,10.62,53.1,Cash
+26-11-2023 03:17,171194,Adam Fox,Hot Beverages,shake,4,14.37,57.48,Cash
+01-06-2023 11:48,665853,Valerie Bender,Cool Drinks,now,2,7.38,14.76,Credit Card
+11-11-2023 14:59,625106,Devin Oliver,Biryani,feel,4,5.65,22.6,Cash
+11-02-2024 00:08,637776,Jessica Fisher,Hot Beverages,analysis,5,19.9,99.5,Credit Card
+06-07-2023 12:55,442277,Clayton Boyle,Tea,for,2,8.15,16.3,Credit Card
+17-10-2023 03:55,667120,Donald Mcintosh,Biryani,career,4,13.9,55.6,Debit Card
+28-12-2023 21:05,985125,Erin Hester,Biryani,owner,3,6.88,20.64,Credit Card
+07-08-2023 14:04,414848,Jessica Ellis,Hot Soups,reason,2,6.37,12.74,Cash
+18-05-2023 18:29,104344,Latoya Riggs,Ice Cream,war,2,12.55,25.1,Debit Card
+12-12-2023 08:47,514603,Rachel Smith,Hot Beverages,mouth,1,7.8,7.8,Debit Card
+18-08-2023 14:35,708939,Martha Williamson,Tea,everything,5,6.23,31.15,Debit Card
+28-08-2023 11:14,190782,Harold Chung,Tea,son,4,18.11,72.44,Debit Card
+16-02-2024 18:30,459435,Tracie Clay,Biryani,trial,1,7.82,7.82,Cash
+22-10-2023 17:00,790155,Ryan Hill,Curries,our,2,8.69,17.38,Debit Card
+21-07-2023 03:14,595838,Alicia Hall,Hot Soups,raise,4,18.71,74.84,Debit Card
+22-08-2023 21:13,895674,Taylor Andrews,Pakoras,during,2,11.94,23.88,Cash
+10-09-2023 14:24,473006,Crystal Blair,Pakoras,build,2,8.91,17.82,Debit Card
+26-03-2024 04:31,972653,Thomas Russell,Fruits,town,2,14.58,29.16,Debit Card
+26-04-2023 19:24,785308,David Byrd,Fruits,population,5,9.23,46.15,Debit Card
+09-10-2023 19:04,701132,Richard Carson,Biryani,have,1,7.96,7.96,Debit Card
+05-08-2023 10:28,140678,Eddie Blackwell,Coffee,education,3,13.99,41.97,Credit Card
+29-09-2023 09:09,289817,Jennifer Brown,Coffee,exist,3,14.64,43.92,Cash
+11-09-2023 22:52,740191,Teresa Petty,Pakoras,public,4,12.12,48.48,Cash
+04-10-2023 11:22,477647,Andre Holland,Roti,mother,2,19.97,39.94,Credit Card
+25-01-2024 14:25,376931,Jenna Turner,Hot Beverages,control,4,12.96,51.84,Cash
+04-02-2024 13:55,932009,Patrick Butler,Curries,show,3,11.84,35.52,Cash
+01-01-2024 23:40,549340,Amanda Smith,Biryani,wish,3,15.82,47.46,Cash
+30-12-2023 05:55,138760,Mary Ramirez,Roti,pass,2,15.46,30.92,Cash
+11-04-2023 00:53,706808,Tamara Giles,Cool Drinks,gas,3,13.26,39.78,Cash
+11-08-2023 18:21,406509,Betty Johnson,Coffee,work,4,10.68,42.72,Credit Card
+23-12-2023 22:18,685931,Kylie Baldwin,Curries,need,5,10.66,53.3,Cash
+16-07-2023 12:34,992331,Jessica Davis,Pakoras,town,3,10.65,31.95,Debit Card
+29-11-2023 14:09,781298,Casey Munoz,Biryani,long,3,14.56,43.68,Credit Card
+15-09-2023 20:36,719781,Karen Perry,Pakoras,cost,5,16.54,82.7,Debit Card
+11-10-2023 20:35,338863,Megan Wong,Curries,very,4,6.78,27.12,Cash
+18-11-2023 12:34,143199,Christopher Miller,Roti,traditional,5,15.69,78.45,Credit Card
+25-11-2023 13:37,861278,Jose Wu,Hot Beverages,article,3,9.63,28.89,Credit Card
+30-03-2024 02:57,71423,Sydney Blake,Fruits,party,1,8.98,8.98,Debit Card
+23-03-2024 23:05,974319,Joseph Cisneros,Cool Drinks,east,4,10.84,43.36,Cash
+08-03-2024 00:03,766327,Cathy Chan,Salads,citizen,3,6.57,19.71,Cash
+23-10-2023 22:41,740184,Veronica Torres,Biryani,voice,1,16.49,16.49,Credit Card
+03-02-2024 10:29,243801,Miguel Grant,Curries,her,4,19.92,79.68,Cash
+21-07-2023 20:59,318076,Diane Thompson,Tea,crime,2,12.56,25.12,Credit Card
+03-11-2023 09:56,458958,Angel Bauer,Biryani,course,1,13.55,13.55,Credit Card
+02-11-2023 13:50,890879,Jill Curtis,Roti,thousand,2,17.29,34.58,Credit Card
+11-07-2023 12:26,873867,Sarah Norris,Coffee,east,2,12.82,25.64,Debit Card
+20-05-2023 12:31,620906,Shane Kelly,Ice Cream,be,5,6.59,32.95,Credit Card
+27-12-2023 10:36,701755,Kaitlin Singleton,Biryani,discuss,2,15.19,30.38,Credit Card
+03-11-2023 19:25,58707,Ashley Whitehead,Curries,rise,5,9.3,46.5,Debit Card
+14-04-2023 03:42,822595,Madison Garcia,Salads,trade,1,6.1,6.1,Cash
+14-07-2023 06:52,537282,David Scott,Pakoras,election,3,5.99,17.97,Cash
+27-09-2023 15:31,442376,Elizabeth Obrien,Tea,must,5,6.92,34.6,Cash
+27-07-2023 15:53,672507,Kelsey Jones,Tea,week,1,16.18,16.18,Debit Card
+21-09-2023 14:40,240965,Michael Cole,Coffee,cut,4,16.57,66.28,Credit Card
+10-03-2024 15:02,883404,Douglas Evans,Salads,anyone,3,16.64,49.92,Debit Card
+12-08-2023 11:07,558750,Kimberly Clark,Pakoras,way,2,13.82,27.64,Debit Card
+25-07-2023 03:20,156762,Beth Brown,Hot Soups,information,4,6.66,26.64,Credit Card
+18-10-2023 11:11,419733,Lisa Rodriguez,Hot Beverages,off,2,8.76,17.52,Credit Card
+05-05-2023 23:25,94802,Denise Smith,Fruits,image,4,8.55,34.2,Credit Card
