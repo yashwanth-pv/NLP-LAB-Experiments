@@ -66,25 +66,6 @@ The lab experiments include:
 * **scikit-learn**
 * **Jupyter Notebook**
 
-## 📂 Repository Structure
-
-```text
-NLP-Lab-Experiments/
-│
-├── Experiment-01/
-├── Experiment-02/
-├── Experiment-03/
-├── Experiment-04/
-├── Experiment-05/
-├── Experiment-06/
-├── Experiment-07/
-├── Experiment-08/
-├── Experiment-09/
-├── Experiment-10/
-│
-├── requirements.txt
-└── README.md
-```
 
 ## ⚙️ Installation
 
@@ -138,11 +119,5 @@ After completing these experiments, students should be able to:
 * Perform basic sentiment analysis.
 * Build simple text classification models.
 * Apply NLP techniques to real-world problems.
-
-## 🤝 Contributing
-
-Contributions, improvements, and suggestions are welcome. Feel free to fork this repository, make your changes, and submit a pull request.
-
-## 📄 License
 
 This project is intended primarily for **educational and academic purposes**.
